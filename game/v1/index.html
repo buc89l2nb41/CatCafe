@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#f6ead6">
+  <title>골목 고양이 찻집</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%B1%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="cv"></canvas>
+
+  <header id="hud">
+    <div class="stat"><span class="ico">💰</span><b id="coins">0</b></div>
+    <div class="stat"><span class="ico">🐟</span><b id="treats">0</b></div>
+    <div class="stat lvbox"><span id="lv">찻집 Lv 1</span><div class="bar"><i id="lvbar"></i></div></div>
+    <div class="stat" title="분위기"><span class="ico">🌿</span><b id="charm">0</b></div>
+  </header>
+
+  <div id="hint" class="hidden"></div>
+  <div id="zoom">
+    <button id="zoomIn" aria-label="확대">＋</button>
+    <button id="zoomOut" aria-label="축소">－</button>
+    <button id="zoomFit" aria-label="맞추기">⤢</button>
+  </div>
+  <button id="collectAll" class="hidden">💰 모두 받기</button>
+
+  <div id="modebar" class="hidden"><div id="modeText"></div><div id="modeBtns"></div></div>
+
+  <nav id="nav">
+    <button data-open="shop"><span>🛋️</span>상점</button>
+    <button data-open="edit"><span>🔨</span>꾸미기</button>
+    <button data-open="cats"><span>🐱</span>고양이<i class="badge"></i></button>
+    <button data-open="walk"><span>🐾</span>산책<i class="badge"></i></button>
+    <button data-open="dex"><span>📖</span>도감</button>
+    <button data-open="quest"><span>📝</span>할 일<i class="badge"></i></button>
+  </nav>
+
+  <div id="sheetWrap" class="hidden">
+    <div id="sheet">
+      <div class="sheet-head"><h2 id="sheetTitle"></h2><button id="sheetClose" aria-label="닫기">✕</button></div>
+      <div id="sheetBody"></div>
+    </div>
+  </div>
+
+  <div id="mini" class="hidden">
+    <div class="mini-card">
+      <h3>🧶 놀아주기</h3>
+      <img id="miniCat" alt="">
+      <p id="miniMsg"></p>
+      <div id="miniBar"><div id="miniGood"></div><div id="miniPerfect"></div><div id="miniNeedle">🧶</div></div>
+      <div id="miniDots"></div>
+      <button id="miniTap" class="big">톡!</button>
+      <button id="miniQuit" class="ghost">그만하기</button>
+    </div>
+  </div>
+
+  <!-- 시작 화면: 이 게임이 무엇인지 먼저 보여 줌 -->
+  <div id="title" class="hidden">
+    <div class="title-card">
+      <canvas id="titleCv" width="260" height="130"></canvas>
+      <div class="title-name">골목 고양이 찻집</div>
+      <p class="title-pitch">골목 끝 작은 찻집에 길고양이들을 들이고,<br>함께 가게를 키우는 느긋한 경영 게임</p>
+      <ul class="title-how">
+        <li><span>🛋️</span><div><b>가구를 놓아 자리를 만들어요</b><br>고양이가 앉으면 코인 방울이 차올라요</div></li>
+        <li><span>🐾</span><div><b>길고양이를 데려와요</b><br>문 앞에 온 손님에게 간식을 건네요</div></li>
+        <li><span>💛</span><div><b>정을 붙여요</b><br>쓰다듬고 놀아 주면 더 많이 벌어요</div></li>
+      </ul>
+      <button id="titleGo" class="big">찻집 열기</button>
+      <p class="title-note">저장은 이 브라우저에만 남아요</p>
+    </div>
+  </div>
+
+  <div id="toasts"></div>
+  <div id="err" class="hidden"></div>
+
+  <script>
+    window.addEventListener('error', function (e) {
+      var el = document.getElementById('err');
+      el.textContent = '오류: ' + (e.message || e.error) + ' (' + (e.filename || '').split('/').pop() + ':' + e.lineno + ')';
+      el.classList.remove('hidden');
+    });
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

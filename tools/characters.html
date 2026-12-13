@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>캐릭터 모아 보기</title>
+<!-- 개발용: game/art/people 의 사람 그림을 한 화면에. 서기·걷기(움직임)·앉기. 그림이 없으면 '아직 없음' -->
+<style>
+  @font-face { font-family: GameFont; src: url(/fonts/NanumSquareRoundR.ttf); }
+  @font-face { font-family: GameFont; src: url(/fonts/NanumSquareRoundB.ttf); font-weight: 700; }
+  body { margin: 0; padding: 16px; background: #f6ead6; color: #3f312b; font-family: GameFont, sans-serif; }
+  h1 { font-size: 20px; margin: 0 0 4px; } h2 { font-size: 16px; margin: 22px 0 8px; }
+  p.sub { margin: 0 0 8px; color: #6f5b4f; font-size: 13px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+  .card { background: #fffaf2; border: 2px solid #e6d5bd; border-radius: 16px; padding: 10px; }
+  .card b { font-size: 15px; } .card small { color: #6f5b4f; font-size: 12px; display: block; margin-bottom: 6px; }
+  .row { display: flex; gap: 8px; align-items: flex-end; justify-content: space-around; min-height: 130px;
+    background: repeating-conic-gradient(#f1e6d4 0 25%, #f8f0e3 0 50%) 0 0 / 16px 16px; border-radius: 10px; padding: 6px; }
+  .cell { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 11px; color: #6f5b4f; }
+  .cell img { height: 110px; width: auto; }
+  .walk { height: 110px; background-repeat: no-repeat; background-size: auto 100%; }
+  .none { height: 110px; width: 60px; display: flex; align-items: center; justify-content: center; text-align: center; border: 2px dashed #d8c6ab; border-radius: 8px; font-size: 11px; }
+  .flip { transform: scaleX(-1); }
+  label { font-size: 13px; }
+</style></head>
+<body>
+<h1>캐릭터 모아 보기</h1>
+<p class="sub">game/art/people 의 그림입니다. 걷기는 게임과 같은 순서(내딛기 → 모으기 → 반대로 내딛기 → 모으기)로 움직입니다. 그림은 왼쪽 아래를 보고, 게임에서 오른쪽으로 갈 때는 뒤집어 씁니다.</p>
+<label><input type="checkbox" id="flip"> 뒤집어 보기 (오른쪽으로 갈 때 모습)</label>
+<h2>손님 (새 캐릭터)</h2><div class="grid" id="guests"></div>
+<h2>직원·이웃</h2><div class="grid" id="npcs"></div>
+<h2>예전 손님 조각 (지금은 안 씀 — 새 캐릭터 그림이 없을 때만 대신 씀)</h2><div class="grid" id="old"></div>
+<script>
+const A = '/art/people/';
+const GUESTS = [['g1', '대학생'], ['g2', '회사원'], ['g3', '할아버지'], ['g4', '꼬마'], ['g5', '청년'], ['g6', '언니']];
+const NPCS = [['staff', '직원'], ['part', '아르바이트'], ['grandma', '윤 할머니'], ['haram', '하람 (옆집 이웃)'], ['seller', '고양이 판매원'], ['truck_driver', '간식 트럭 직원']];
+const load = src => new Promise(r => { const im = new Image(); im.onload = () => r(im); im.onerror = () => r(null); im.src = src; });
+const none = t => `<div class="cell"><div class="none">${t}<br>아직 없음</div></div>`;
+async function cell(file, label) { const im = await load(A + file); return im ? `<div class="cell"><img src="${A + file}" alt=""><span>${label}</span></div>` : none(label); }
+// 걷기: 게임과 같은 순서 — 내딛기(0칸) → 모으기(서 있는 그림) → 내딛기(1칸) → 모으기, 1초에 7번
+const walkers = [];
+async function walk(file) {
+  const im = await load(A + file); if (!im) return none('걷기');
+  const standFile = file.replace('_walk_x4', '_stand'), st = await load(A + standFile);
+  const fw = im.width / 4, w = Math.round(110 * fw / im.height), id = 'w' + walkers.length;
+  walkers.push({ id, im, w });
+  return `<div class="cell"><canvas id="${id}" class="walk" width="${(w + 20) * 2}" height="240" style="width:${w + 20}px;height:120px"></canvas><span>걷기</span></div>`;
+}
+// 게임(sprites.js)과 같은 움직임: 4칸을 1초에 6칸씩, 1초에 3걸음 리듬으로 몸 띄우기·기우뚱·허리 아래 다리 좁혔다 펴기
+const t0 = performance.now();
+function tick(now) {
+  const t = (now - t0) / 1000, f = Math.floor(t * 6) % 4, ph = t * Math.PI * 3;
+  const flip = document.getElementById('flip').checked, s = 2;
+  const lift = Math.abs(Math.sin(ph)) * 5, tilt = Math.sin(ph) * 0.06, legs = 1, hip = 0.7;
+  for (const k of walkers) {
+    const c = document.getElementById(k.id); if (!c) continue;
+    const g = c.getContext('2d'), fw = k.im.width / 4, fh = k.im.height, dh = 110 * s, dw = k.w * s;
+    g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, c.width, c.height);
+    g.translate(c.width / 2, c.height - 4 - lift * s); g.rotate(tilt); if (flip) g.scale(-1, 1);
+    g.drawImage(k.im, f * fw, fh * hip, fw, fh * (1 - hip), -dw * legs / 2, -dh * (1 - hip), dw * legs, dh * (1 - hip));
+    g.drawImage(k.im, f * fw, 0, fw, fh * hip + 1, -dw / 2, -dh, dw, dh * hip + 1);
+  }
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+async function card(id, name, sit) {
+  const parts = [await cell(`${id}_stand.png`, '서기'), await walk(`${id}_walk_x4.png`)];
+  if (sit) parts.push(await cell(`${id}_sit.png`, '앉기'));
+  return `<div class="card"><b>${name}</b><small>${id}</small><div class="row">${parts.join('')}</div></div>`;
+}
+(async () => {
+  document.getElementById('guests').innerHTML = (await Promise.all(GUESTS.map(([id, n]) => card('guest_' + id, n, true)))).join('');
+  document.getElementById('npcs').innerHTML = (await Promise.all(NPCS.map(([id, n]) => card(id, n, false)))).join('');
+  const oldParts = await Promise.all([['guest_body_stand.png', '몸 서기'], ['guest_body_sit.png', '몸 앉기'],
+    ...['short', 'bob', 'bun', 'long', 'cap'].map(h => [`guest_hair_${h}.png`, '머리 ' + h]),
+    ...['smile', 'calm', 'wink', 'open'].map(f => [`guest_face_${f}.png`, '얼굴 ' + f])].map(([f, l]) => cell(f, l)));
+  document.getElementById('old').innerHTML = `<div class="card" style="grid-column:1/-1"><b>예전 방식 조각</b><small>새 캐릭터 그림이 없는 손님만 이 방식으로 그려요</small><div class="row" style="flex-wrap:wrap">${oldParts.join('')}</div></div>`;
+})();
+document.getElementById('flip').addEventListener('change', e => document.querySelectorAll('.row img').forEach(el => el.classList.toggle('flip', e.target.checked)));
+</script>
+</body></html>

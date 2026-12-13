@@ -1,0 +1,125 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>골목 고양이 찻집 자동 테스트</title>
+<style>
+  body { margin: 0; display: flex; gap: 12px; font: 14px/1.5 'Malgun Gothic', sans-serif; background: #333; color: #eee; }
+  iframe { width: 390px; height: 800px; border: 0; flex: none; background: #fff; }
+  #log { padding: 10px; white-space: pre-wrap; }
+  .ok { color: #8f8; } .no { color: #f88; }
+</style>
+<iframe id="f" src="/v1/?demo&hour=12"></iframe>
+<div id="log">테스트 중…</div>
+<script>
+const out = [];
+const log = (ok, msg) => { out.push(`<span class="${ok ? 'ok' : 'no'}">${ok ? '✔' : '✘'} ${msg}</span>`); document.getElementById('log').innerHTML = out.join('\n'); };
+const wait = ms => new Promise(r => setTimeout(r, ms));
+const f = document.getElementById('f');
+f.onload = async () => {
+  try {
+    await wait(1200);
+    const w = f.contentWindow, d = f.contentDocument, $ = s => d.querySelector(s);
+    const { G, cam, iso, RT } = w.__dbg;
+    const err = () => !$('#err').classList.contains('hidden') ? $('#err').textContent : '';
+    const tapWorld = (wx, wy) => {
+      const x = cam.x + wx * cam.z, y = cam.y + wy * cam.z, cv = $('#cv');
+      for (const t of ['pointerdown', 'pointerup']) cv.dispatchEvent(new w.PointerEvent(t, { pointerId: 7, clientX: x, clientY: y, bubbles: true }));
+    };
+    const tapTile = (tx, ty) => { const p = iso(tx + 0.5, ty + 0.5); tapWorld(p.x, p.y); };
+    const click = sel => { const el = $(sel); if (!el) throw new Error('없음: ' + sel); el.click(); };
+    const until = async sel => { for (let i = 0; i < 100 && !$(sel); i++) await wait(100); };
+    log(!err(), '처음 화면 오류 없음 ' + err());
+    log(G.cats.length === 5 && G.furniture.length === 9, `시연 찻집: 고양이 ${G.cats.length}, 가구 ${G.furniture.length}`);
+
+    // 1. 가구 사서 놓기
+    let coins = G.coins, n = G.furniture.length;
+    click('[data-open="shop"]'); await wait(100);
+    log($('#sheetTitle').textContent === '상점', '상점 열림');
+    click('[data-act="buy"][data-id="cushion"]'); await wait(100);
+    log(!$('#modebar').classList.contains('hidden'), '놓기 모드 시작');
+    tapTile(4, 4); await wait(100);
+    log(G.furniture.length === n + 1 && G.coins === coins - 40, `방석 놓기: 가구 ${G.furniture.length}, 코인 ${coins}→${G.coins}`);
+
+    // 2. 코인 방울 받기
+    await wait(300);
+    coins = G.coins;
+    const f0 = G.furniture.find(x => x.pending >= 10);
+    const p0 = iso(f0.x + 0.5, f0.y + 0.5);
+    const seatH = { cushion: 5, teatable: 14, basket: 9, tower: 43, sofa: 10 }[f0.id];
+    tapWorld(p0.x, p0.y - seatH - 42); await wait(100);
+    log(G.coins > coins, `코인 방울 누르기 (${f0.id}): ${coins}→${G.coins}`);
+    coins = G.coins;
+    click('#collectAll'); await wait(100);
+    log(G.coins > coins, `모두 받기: ${coins}→${G.coins}`);
+
+    // 3. 길고양이 데려오기
+    G.expand = 1; // 정원 늘려서 시험
+    const sp = iso(0.55, w.__dbg.S.roomSize() - 0.45);
+    tapWorld(sp.x, sp.y - 20); await wait(150);
+    log($('#sheetTitle').textContent === '문 앞의 길고양이', '길고양이 창 열림: ' + $('#sheetTitle').textContent);
+    const cats = G.cats.length, treats = G.treats;
+    click('[data-act="adopt"]'); await wait(150);
+    log(G.cats.length === cats + 1 && G.treats <= treats && !G.stray, `데려오기: 고양이 ${cats}→${G.cats.length}, 간식 ${treats}→${G.treats}`);
+    log(!!$('#sheetTitle').textContent, '새 고양이 창: ' + $('#sheetTitle').textContent);
+
+    // 4. 쓰다듬기, 간식, 이름
+    const c = G.cats[G.cats.length - 1];
+    const aff = c.aff + c.lv * 100;
+    click('[data-act="pet"]'); await wait(100);
+    log(c.aff + c.lv * 100 > aff, `쓰다듬기: 애정 ${c.aff}`);
+    const t2 = G.treats;
+    click('[data-act="feed"]'); await wait(100);
+    log(G.treats === t2 - 1, `간식 주기: ${t2}→${G.treats}`);
+    $('#renameInput').value = '테스트냥'; click('[data-act="rename"]'); await wait(100);
+    log(c.name === '테스트냥', '이름 바꾸기: ' + c.name);
+
+    // 5. 놀아주기
+    click('[data-act="play"]'); await wait(200);
+    log(!$('#mini').classList.contains('hidden'), '놀아주기 창 열림');
+    for (let i = 0; i < 5; i++) { $('#miniTap').dispatchEvent(new w.PointerEvent('pointerdown', { bubbles: true })); await wait(450); }
+    await wait(900);
+    log($('#mini').classList.contains('hidden') && c.playAt > 0, '놀아주기 5번 → 끝남');
+
+    // 6. 산책
+    click('[data-open="walk"]'); await wait(100);
+    click('[data-act="pickRegion"][data-region="market"]'); await wait(100);
+    const chip = $('[data-act="sendWalk"]');
+    const wid = +chip.dataset.uid; chip.click(); await wait(100);
+    const wc = G.cats.find(x => x.uid === wid);
+    log(!!wc.away && !RT.has(wid), `산책 보내기: ${wc.name} → ${wc.away && wc.away.region}`);
+    wc.away.until = Date.now() - 1; await until('[data-act="claimWalk"]');
+    click('[data-act="claimWalk"]'); await wait(100);
+    log(!wc.away, '산책 보상 받기');
+
+    // 7. 꾸미기: 강화, 옮기기, 팔기
+    click('#sheetClose');
+    click('[data-open="edit"]'); await wait(100);
+    const tf = G.furniture.find(x => x.id === 'teatable');
+    tapTile(tf.x, tf.y); await wait(100);
+    click('[data-mb="up"]'); await wait(100);
+    log(tf.lv === 2, '찻상 강화 Lv ' + tf.lv);
+    click('[data-mb="move"]'); await wait(100);
+    tapTile(4, 3); await wait(100);
+    log(tf.x === 4 && tf.y === 3, `옮기기 → (${tf.x},${tf.y})`);
+    const nf = G.furniture.length;
+    click('[data-mb="sell"]'); await wait(50); click('[data-mb="sell"]'); await wait(100);
+    log(G.furniture.length === nf - 1, '팔기 (두 번 눌러 확인)');
+    click('[data-mb="done"]'); await wait(100);
+
+    // 8. 나머지 창
+    for (const k of ['cats', 'dex', 'quest']) { click(`[data-open="${k}"]`); await wait(100); log(!$('#sheetWrap').classList.contains('hidden') && $('#sheetBody').innerHTML.length > 100, `${k} 창 열림`); }
+    click('[data-open="cats"]'); await wait(100);
+    click('[data-act="breedStart"]'); await wait(100);
+    const rows = d.querySelectorAll('[data-act="breedPick"]');
+    rows[0].click(); await wait(50); d.querySelectorAll('[data-act="breedPick"]')[1].click(); await wait(50);
+    click('[data-act="breedGo"]'); await wait(100);
+    log(!!G.nursery, '인연 맺기 시작');
+    G.nursery.readyAt = Date.now() - 1; await until('[data-act="kitten"]');
+    const ck = G.cats.length;
+    click('[data-act="kitten"]'); await wait(150);
+    log(G.cats.length === ck + 1, '새끼 고양이 맞이하기: ' + G.cats[G.cats.length - 1].name);
+    await wait(500);
+    log(!err(), '끝까지 오류 없음 ' + err());
+  } catch (e) { log(false, '테스트 중단: ' + e.message); }
+  document.title = 'DONE';
+};
+</script>

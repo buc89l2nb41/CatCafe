@@ -1,0 +1,52 @@
+{
+  "_note": "임시값입니다. 원작 기획 데이터가 아닙니다. expand: 확장 단계, cafe_level: 카페 레벨, interior_reward: 인테리어 점수 구간 보상",
+  "expand": [
+    { "step": 0, "width": 8, "height": 8, "max_cat": 5, "max_table": 2, "extra_bed": 0 },
+    { "step": 1, "width": 10, "height": 10, "max_cat": 8, "max_table": 3, "extra_bed": 1, "time_sec": 180, "currency": "gold", "value": 8000 },
+    { "step": 2, "width": 12, "height": 12, "max_cat": 12, "max_table": 5, "extra_bed": 1, "time_sec": 900, "currency": "gold", "value": 40000 }
+  ],
+  "cafe_level": [
+    { "lv": 1, "name": "골목 첫 가게", "exp": 0 },
+    { "lv": 2, "name": "동네 찻집", "exp": 60 },
+    { "lv": 3, "name": "단골 찻집", "exp": 200 },
+    { "lv": 4, "name": "소문난 찻집", "exp": 500 },
+    { "lv": 5, "name": "골목 명소", "exp": 1200 },
+    { "lv": 6, "name": "고양이 거리의 자랑", "exp": 3000 }
+  ],
+  "mood": {
+    "_note": "분위기(인테리어 점수 합)의 계속 효과. gold: 점수 per점마다 찻상 수입 +1%, 최대 max%. rare: 펫샵에서 ★2 이상이 나올 비중 × (1 + 점수/per), 최대 ×(1+max)",
+    "gold": { "per": 5, "max": 30 },
+    "rare": { "per": 100, "max": 1 }
+  },
+  "interior_reward": [
+    { "score": 30, "currency": "bangul", "value": 3 },
+    { "score": 80, "currency": "gold", "value": 2000 },
+    { "score": 150, "currency": "bangul", "value": 10 }
+  ],
+  "staff": {
+    "pocket": { "interval_sec": 240, "currency": "gold", "value": 80 },
+    "part_pocket": { "interval_sec": 120, "currency": "gold", "value": 60 },
+    "part_hire": [
+      { "index": 0, "name": "주말 아르바이트", "floor": 1, "level": 1, "work_sec": 600, "currency": "gold", "value": 500 },
+      { "index": 1, "name": "하루 아르바이트", "floor": 1, "level": 3, "work_sec": 3600, "currency": "bangul", "value": 5 }
+    ]
+  },
+  "themes": [
+    {
+      "id": "theme_green", "name": "초록 정원 묶음", "currency": "gold", "value": 4000,
+      "items": [
+        { "id": "plant", "x": 0, "y": 0, "dir": 0 }, { "id": "plant", "x": 2, "y": 0, "dir": 0 },
+        { "id": "grass_pot", "x": 4, "y": 0, "dir": 0 }, { "id": "tank", "x": 0, "y": 2, "dir": 0 },
+        { "id": "mobile", "x": 3, "y": 3, "dir": 0 }
+      ]
+    },
+    {
+      "id": "theme_reading", "name": "책 읽는 밤 묶음", "currency": "bangul", "value": 12,
+      "items": [
+        { "id": "shelf", "x": 0, "y": 0, "dir": 0 }, { "id": "shelf", "x": 1, "y": 0, "dir": 0 },
+        { "id": "lamp", "x": 3, "y": 0, "dir": 0 }, { "id": "radio", "x": 0, "y": 2, "dir": 0 },
+        { "id": "catbox", "x": 3, "y": 3, "dir": 0 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "_note": "임시값입니다. 원작 기획 데이터가 아닙니다.",
+  "host_time_sec": 90,
+  "health_cost": 15,
+  "satiety_cost": 10,
+  "intimacy_cost": 4,
+  "cat_exp": 10,
+  "cafe_exp": 8,
+  "guest_sale_interval_sec": 20,
+  "overtime_unit_sec": 60,
+  "overtime_max_count": 10,
+  "table_clean_sec": 4
+}

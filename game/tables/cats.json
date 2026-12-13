@@ -1,0 +1,79 @@
+{
+  "_note": "임시값입니다. 원작 기획 데이터가 아닙니다. breeds의 look은 이 게임 그림(art.js)에 쓰는 털색 후보입니다.",
+  "fav": {
+    "_note": "고양이마다 좋아하는 가구 하나. 접대하는 찻상에서 range칸 안(같은 층)에 그 가구가 있으면 수입 +gold_pct%, 친밀이 줄지 않음",
+    "pool": ["plant", "lamp", "shelf", "tank", "radio", "grass_pot", "tower_basic", "sofa_one", "bed_basket", "wheel", "mobile"],
+    "range": 2, "gold_pct": 20
+  },
+  "dex": {
+    "_note": "도감: 털색 × 무늬. 처음 만난 칸마다 new_reward, 채운 칸 수가 count에 닿으면 milestones 보상(한 번씩)",
+    "colors": [["cheese", "치즈"], ["cream", "크림"], ["blue", "잿빛"], ["white", "하양"], ["choco", "초코"], ["black", "까망"]],
+    "new_reward": { "currency": "gold", "value": 150 },
+    "milestones": [
+      { "count": 6, "currency": "bangul", "value": 3 },
+      { "count": 12, "currency": "bangul", "value": 5 },
+      { "count": 24, "currency": "bangul", "value": 10 },
+      { "count": 36, "currency": "bangul", "value": 20 }
+    ]
+  },
+  "breeds": [
+    { "index": 0, "name_ko": "골목 치즈", "name_en": "Alley Cheese", "cry": "high", "pet_spot": "머리", "brush_spot": "등", "look": ["cheese", "cream"] },
+    { "index": 1, "name_ko": "잿빛 단모", "name_en": "Ash Shorthair", "cry": "low", "pet_spot": "턱", "brush_spot": "꼬리", "look": ["blue", "white"] },
+    { "index": 2, "name_ko": "밤색 장모", "name_en": "Chestnut Longhair", "cry": "soft", "pet_spot": "볼", "brush_spot": "배", "look": ["choco", "black"] }
+  ],
+  "variations": [
+    { "index": 0, "name": "단색", "pattern": "solid" },
+    { "index": 1, "name": "줄무늬", "pattern": "tabby" },
+    { "index": 2, "name": "턱시도", "pattern": "tuxedo" },
+    { "index": 3, "name": "점박이", "pattern": "spots" },
+    { "index": 4, "name": "얼룩", "pattern": "patch" },
+    { "index": 5, "name": "포인트", "pattern": "point" },
+    { "index": 6, "name": "양말", "pattern": "tuxedo" }
+  ],
+  "intimacy_types": [
+    { "index": 0, "name": "다정한 편", "good": "쓰다듬기", "bad": "큰 소리" },
+    { "index": 1, "name": "새침한 편", "good": "혼자 있는 시간", "bad": "안아 올리기" },
+    { "index": 2, "name": "장난꾸러기", "good": "놀이", "bad": "기다리기" }
+  ],
+  "activeness": [
+    { "index": 0, "name": "느긋함", "group": "rest", "ratio": 0.25 },
+    { "index": 1, "name": "보통", "group": "normal", "ratio": 0.5 },
+    { "index": 2, "name": "활발함", "group": "play", "ratio": 0.8 }
+  ],
+  "skills": [
+    { "index": 0, "name": "손님 눈맞춤", "desc": "손님과 눈을 잘 맞춰요" },
+    { "index": 1, "name": "꾹꾹이", "desc": "앞발로 꾹꾹 눌러요" },
+    { "index": 2, "name": "골골송", "desc": "골골 소리를 내요" }
+  ],
+  "levels": [
+    { "lv": 1, "exp": 0, "max_health": 60, "max_satiety": 40 },
+    { "lv": 2, "exp": 30, "max_health": 70, "max_satiety": 45 },
+    { "lv": 3, "exp": 80, "max_health": 80, "max_satiety": 50 },
+    { "lv": 4, "exp": 160, "max_health": 90, "max_satiety": 55 },
+    { "lv": 5, "exp": 300, "max_health": 100, "max_satiety": 60 }
+  ],
+  "behavior": {
+    "_note": "화면 속 고양이 자동 행동 조절값(임시). 판단 간격(초), 쉼터를 찾는 건강 비율, 상자에 들어가 있는 시간(초), 장난감 노는 시간(초)",
+    "think_sec": [2, 5],
+    "rest_below_health_ratio": 0.6,
+    "box_sec": [6, 14],
+    "toy_play_sec": [5, 9]
+  },
+  "start_intimacy": 40,
+  "max_intimacy": 100,
+  "feed": { "catfood_satiety": 15, "need_snack_satiety": 25, "need_snack_intimacy": 8 },
+  "need_snack_pool": ["fish_cookie", "dried_anchovy", "catgrass", "chicken_muffin", "salmon_jerky"],
+  "breed_left_default": 2,
+  "names": ["콩이", "두부", "보리", "호떡", "모찌", "율무", "깨비", "단추", "구름", "밤톨", "라떼", "녹차", "쿠키", "망고", "순무", "감자", "별이", "호두", "땅콩", "만두", "유자", "팥떡", "솜이"],
+  "start_cats": [
+    { "breed": 0, "variation": 1, "grade": 1, "gender": "f", "name": "콩이" },
+    { "breed": 1, "variation": 0, "grade": 1, "gender": "m", "name": "두부" }
+  ],
+  "petshop": {
+    "display_count": 3,
+    "display_sec": 1800,
+    "refresh": { "currency": "bangul", "value": 2 },
+    "price_by_grade": { "1": { "currency": "gold", "value": 2000 }, "2": { "currency": "gold", "value": 6000 }, "3": { "currency": "bangul", "value": 20 } },
+    "grade_weight": { "1": 70, "2": 25, "3": 5 }
+  }
+}

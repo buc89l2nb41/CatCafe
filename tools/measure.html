@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><title>…</title>
+<!-- 모드 바 버튼 크기 재기 (개발용) -->
+<iframe id="f" src="/?demo&hour=12&place=shelf" style="width:500px;height:860px;border:0"></iframe>
+<pre id="o"></pre>
+<script>
+f.onload = () => setTimeout(() => {
+  const d = f.contentDocument, out = [];
+  for (const b of d.querySelectorAll('#modeBtns button')) {
+    const s = f.contentWindow.getComputedStyle(b), r = b.getBoundingClientRect();
+    out.push(`${b.textContent} | top ${r.top.toFixed(1)} | ${r.width.toFixed(0)}x${r.height.toFixed(0)} | font ${s.fontSize} ${s.fontFamily} ${s.fontWeight} | pad ${s.padding} | lh ${s.lineHeight} | cls ${b.className}`);
+  }
+  o.textContent = out.join('\n'); document.title = 'DONE';
+}, 2500);
+</script>

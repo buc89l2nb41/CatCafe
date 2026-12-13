@@ -1,0 +1,31 @@
+{
+  "_note": "임시값입니다. 원작 기획 데이터가 아니며, 이 게임에서 시험해 보려고 정한 숫자입니다. 표를 바꾸면 코드 수정 없이 반영됩니다.",
+  "start": { "gold": 3000, "bangul": 30, "coupon": 0, "catfood": 10 },
+  "floor": { "floor_width": 8, "floor_height": 8, "floor_max_width": 12, "floor_max_height": 12 },
+  "floor_limit": { "cart": 2, "bed": 1, "dryer": 1, "oven": 1, "landmark": 1, "bowl": 1, "quizbox": 1, "truck_sign": 1 },
+  "toy_interval_sec": { "mobile": 90, "mouse": 70, "cat_wheel": 80 },
+  "satiety": { "interval_sec": 120, "decrease": 1 },
+  "sick_heal_bangul": 3,
+  "runaway": { "intimacy_condition": 10, "countdown_time": 180, "detective_bangul_value": 5, "basic_comeback_time_sec": 900, "comeback_intimacy": 30 },
+  "instant_bangul_per_hour": {
+    "host": 6, "dry": 6, "oven": 6, "catgrass": 6, "expand": 10, "upgrade": 8, "bed_clean": 4, "cart_refill": 6, "hunt": 6, "kitten": 6, "bowl_clean": 4, "burn": 6, "truck_cool": 4, "build": 8
+  },
+  "hidden": {
+    "_note": "게임 방향(bible/direction.md)에서 '미룸'으로 정한 기능. 코드는 남기고 화면에서만 숨김. 지우면 다시 보임",
+    "features": ["hotel", "part", "other_cafe", "friends", "seller", "costume", "guide"],
+    "furniture": ["quiz_box", "truck_sign", "landmark_well", "dryer_bamboo"]
+  },
+  "inventory": { "furniture_slot_max": 40, "consumable_slot_max": 20, "consumable_stack_max": 99 },
+  "start_layout": [
+    { "id": "counter_wood", "x": 2, "y": 0, "dir": 0 },
+    { "id": "table_round", "x": 4, "y": 3, "dir": 0 },
+    { "id": "snack_cart", "x": 6, "y": 0, "dir": 0 },
+    { "id": "sofa_one", "x": 0, "y": 3, "dir": 0 },
+    { "id": "plant", "x": 0, "y": 0, "dir": 0 },
+    { "id": "grass_pot", "x": 7, "y": 5, "dir": 0 }
+  ],
+  "catfood_packs": [
+    { "amount": 10, "currency": "gold", "value": 300 },
+    { "amount": 50, "currency": "gold", "value": 1300 }
+  ]
+}

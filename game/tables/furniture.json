@@ -1,0 +1,83 @@
+{
+  "_note": "임시값입니다. 원작 기획 데이터가 아닙니다. 공통 키: name, desc, kind, group, interior_type, interior_score, currency, value(구매), sell_currency, sell_value, art. 그 밖의 키는 그 kind에만 있습니다. shop:false 는 상점에 올리지 않는 것(강화 다음 단계)입니다.",
+  "items": {
+    "counter_wood": { "name": "나무 카운터", "desc": "직원이 서 있는 곳. 친구가 와서 도장을 찍어요", "kind": "counter", "group": "general", "interior_type": "cozy", "interior_score": 4, "currency": "gold", "value": 800, "sell_currency": "gold", "sell_value": 300 },
+
+    "table_round": { "name": "동그란 찻상", "desc": "고양이가 손님을 맞는 자리. 의자 두 개가 딸려 와요", "kind": "table", "group": "general", "interior_type": "cozy", "interior_score": 3, "currency": "gold", "value": 1200, "sell_currency": "gold", "sell_value": 400,
+      "gold_fixed": 60, "gold_overtime": 6, "order_icon": "🍵", "cat_lv_min": 1, "cat_lv_max": 99,
+      "upgrade": { "time_sec": 60, "currency": "gold", "value": 2500, "next": "table_round2" } },
+    "table_round2": { "name": "꽃무늬 찻상", "desc": "손님이 더 오래 머물고 싶어 해요", "kind": "table", "group": "general", "shop": false, "interior_type": "cozy", "interior_score": 6, "currency": "gold", "value": 0, "sell_currency": "gold", "sell_value": 1200,
+      "gold_fixed": 110, "gold_overtime": 10, "order_icon": "🍰", "cat_lv_min": 2, "cat_lv_max": 99 },
+
+    "snack_cart": { "name": "간식 진열대", "desc": "채워 두면 손님이 간식을 사 가요", "kind": "cart", "group": "general", "interior_type": "cozy", "interior_score": 3, "currency": "gold", "value": 900, "sell_currency": "gold", "sell_value": 300,
+      "unit": 6, "sell_gold": 15, "sell_exp": 2, "refill_currency": "gold", "refill_cost": 40, "refill_sec": 30, "shelf_life_sec": 900, "snack_icon": "🍡",
+      "upgrade": { "time_sec": 90, "currency": "gold", "value": 2000, "next": "snack_cart2" } },
+    "snack_cart2": { "name": "유리 진열장", "desc": "더 많이, 더 오래 진열해요", "kind": "cart", "group": "general", "shop": false, "interior_type": "modern", "interior_score": 6, "currency": "gold", "value": 0, "sell_currency": "gold", "sell_value": 900,
+      "unit": 10, "sell_gold": 18, "sell_exp": 3, "refill_currency": "gold", "refill_cost": 70, "refill_sec": 40, "shelf_life_sec": 1800, "snack_icon": "🍮" },
+
+    "oven_brick": { "name": "간식 화덕", "desc": "고양이 간식을 한곳에서 모두 만들어요 (쿠키·머핀·말린 멸치·연어 육포·캣그라스)", "kind": "oven", "group": "general", "interior_type": "cozy", "interior_score": 4, "currency": "gold", "value": 1500, "sell_currency": "gold", "sell_value": 500,
+      "slots": 2,
+      "recipes": [
+        { "item": "fish_cookie", "time_sec": 45, "currency": "gold", "cost": 30, "amount": 2 },
+        { "item": "chicken_muffin", "time_sec": 120, "currency": "gold", "cost": 80, "amount": 2 },
+        { "item": "dried_anchovy", "time_sec": 60, "currency": "gold", "cost": 30, "amount": 2 },
+        { "item": "salmon_jerky", "time_sec": 180, "currency": "gold", "cost": 90, "amount": 2 },
+        { "item": "catgrass", "time_sec": 90, "currency": "gold", "cost": 20, "amount": 2 }
+      ],
+      "upgrade": { "time_sec": 120, "currency": "gold", "value": 3000, "next": "oven_brick2" } },
+    "oven_brick2": { "name": "큰 간식 화덕", "desc": "한 번에 세 판", "kind": "oven", "group": "general", "shop": false, "interior_type": "cozy", "interior_score": 7, "currency": "gold", "value": 0, "sell_currency": "gold", "sell_value": 1500,
+      "slots": 3,
+      "recipes": [
+        { "item": "fish_cookie", "time_sec": 40, "currency": "gold", "cost": 30, "amount": 2 },
+        { "item": "chicken_muffin", "time_sec": 100, "currency": "gold", "cost": 80, "amount": 2 },
+        { "item": "dried_anchovy", "time_sec": 50, "currency": "gold", "cost": 30, "amount": 2 },
+        { "item": "salmon_jerky", "time_sec": 150, "currency": "gold", "cost": 90, "amount": 2 },
+        { "item": "catgrass", "time_sec": 75, "currency": "gold", "cost": 20, "amount": 2 }
+      ] },
+
+    "dryer_bamboo": { "name": "대나무 건조대", "desc": "말린 간식을 만들어요. 친구가 도우면 더 많이 나와요", "kind": "dryer", "group": "general", "interior_type": "nature", "interior_score": 4, "currency": "gold", "value": 1500, "sell_currency": "gold", "sell_value": 500,
+      "slots": 2,
+      "recipes": [
+        { "item": "dried_anchovy", "time_sec": 60, "currency": "gold", "cost": 30, "amount": 2 },
+        { "item": "salmon_jerky", "time_sec": 180, "currency": "gold", "cost": 90, "amount": 2 }
+      ] },
+
+    "grass_pot": { "name": "캣그라스 화분", "desc": "씨앗을 심으면 자라요. 친구가 물을 주면 더 많이 자라요", "kind": "grass", "group": "general", "interior_type": "nature", "interior_score": 3, "currency": "gold", "value": 700, "sell_currency": "gold", "sell_value": 250,
+      "grow_sec": 90, "seed_currency": "gold", "seed_cost": 20, "item": "catgrass", "amount": 2 },
+
+    "bed_basket": { "name": "라탄 침대", "desc": "고양이가 푹 자고 일어나요. 쓰고 나면 청소가 필요해요", "kind": "bed", "group": "general", "interior_type": "nature", "interior_score": 3, "currency": "gold", "value": 1000, "sell_currency": "gold", "sell_value": 350, "art": "basket",
+      "sleep_sec": 60, "recover_health": 60, "clean_sec": 30, "cat_lv_min": 1, "cat_lv_max": 99 },
+
+    "tower_basic": { "name": "3층 캣타워", "desc": "층마다 한 마리씩 쉬어요", "kind": "tower", "group": "general", "interior_type": "modern", "interior_score": 5, "currency": "gold", "value": 1800, "sell_currency": "gold", "sell_value": 600, "art": "tower",
+      "slots": 3, "recover_sec": 45, "recover_health": 25, "cat_lv_min": 1, "cat_lv_max": 99 },
+
+    "sofa_one": { "name": "1인 소파", "desc": "한 마리가 기대어 쉬어요", "kind": "sofa", "group": "general", "interior_type": "cozy", "interior_score": 3, "currency": "gold", "value": 900, "sell_currency": "gold", "sell_value": 300, "art": "sofa",
+      "recover_sec": 40, "recover_health": 20, "cat_lv_min": 1, "cat_lv_max": 99 },
+
+    "wheel": { "name": "캣휠", "desc": "고양이가 알아서 와서 달려요", "kind": "wheel", "group": "general", "interior_type": "modern", "interior_score": 4, "currency": "gold", "value": 1600, "sell_currency": "gold", "sell_value": 500 },
+    "mouse_toy": { "name": "태엽 쥐", "desc": "고양이가 가끔 와서 쫓아다녀요", "kind": "mouse", "group": "general", "interior_type": "cozy", "interior_score": 2, "currency": "gold", "value": 400, "sell_currency": "gold", "sell_value": 120 },
+    "mobile": { "name": "깃털 모빌", "desc": "고양이가 가끔 와서 앞발로 툭툭", "kind": "mobile", "group": "general", "interior_type": "nature", "interior_score": 2, "currency": "gold", "value": 500, "sell_currency": "gold", "sell_value": 150 },
+    "catbox": { "name": "종이 상자", "desc": "고양이가 들어갔다 나왔다 해요", "kind": "catbox", "group": "general", "interior_type": "cozy", "interior_score": 1, "currency": "gold", "value": 150, "sell_currency": "gold", "sell_value": 50 },
+
+    "landmark_well": { "name": "소원 우물", "desc": "가끔 선물을 꺼내 줘요. 횟수가 정해져 있어요", "kind": "landmark", "group": "general", "interior_type": "nature", "interior_score": 10, "currency": "bangul", "value": 15, "sell_currency": "gold", "sell_value": 1000,
+      "wait_sec": 300, "count": 5, "reward": [ { "currency": "gold", "value": 300 }, { "currency": "catfood", "value": 3 }, { "currency": "coin", "value": 2 }, { "currency": "bangul", "value": 1 } ] },
+    "giftbox": { "name": "선물 상자", "desc": "친구 카페에서 받을 수 있어요. 내 카페에서는 눌러 보기만 해요", "kind": "giftbox", "group": "decor", "interior_type": "cozy", "interior_score": 2, "currency": "gold", "value": 600, "sell_currency": "gold", "sell_value": 200, "grade": 1 },
+    "kitten_cushion": { "name": "새끼 쿠션", "desc": "새끼 고양이가 쉬며 자라는 자리", "kind": "cushion", "group": "general", "interior_type": "cozy", "interior_score": 2, "currency": "gold", "value": 800, "sell_currency": "gold", "sell_value": 250 },
+    "stray_bowl": { "name": "길고양이 밥그릇", "desc": "밥을 채우면 길고양이가 찾아와요", "kind": "bowl", "group": "general", "interior_type": "nature", "interior_score": 2, "currency": "gold", "value": 1000, "sell_currency": "gold", "sell_value": 300, "min_cafe_level": 2 },
+    "quiz_box": { "name": "간식 퀴즈 상자", "desc": "길고양이가 원하는 간식을 맞혀요", "kind": "quizbox", "group": "general", "interior_type": "cozy", "interior_score": 2, "currency": "gold", "value": 500, "sell_currency": "gold", "sell_value": 150, "min_cafe_level": 2 },
+    "truck_sign": { "name": "간식 트럭 간판", "desc": "간식 트럭이 들르는 곳", "kind": "truck_sign", "group": "general", "interior_type": "modern", "interior_score": 3, "currency": "gold", "value": 1500, "sell_currency": "gold", "sell_value": 500, "min_cafe_level": 3 },
+
+    "plant": { "name": "몬스테라 화분", "desc": "장식 · 인테리어 점수", "kind": "decor", "group": "decor", "interior_type": "nature", "interior_score": 3, "currency": "gold", "value": 200, "sell_currency": "gold", "sell_value": 70, "art": "plant", "build_sec": 8 },
+    "lamp": { "name": "노란 스탠드", "desc": "장식 · 밤에 빛나요", "kind": "decor", "group": "decor", "interior_type": "cozy", "interior_score": 5, "currency": "gold", "value": 500, "sell_currency": "gold", "sell_value": 170, "art": "lamp", "build_sec": 15 },
+    "shelf": { "name": "책장", "desc": "장식 · 인테리어 점수", "kind": "decor", "group": "decor", "interior_type": "cozy", "interior_score": 8, "currency": "gold", "value": 1200, "sell_currency": "gold", "sell_value": 400, "art": "shelf", "build_sec": 30 },
+    "tank": { "name": "작은 어항", "desc": "장식 · 인테리어 점수", "kind": "decor", "group": "decor", "interior_type": "nature", "interior_score": 12, "currency": "gold", "value": 2500, "sell_currency": "gold", "sell_value": 800, "art": "tank", "build_sec": 45 },
+    "radio": { "name": "옛날 라디오", "desc": "장식 · 인테리어 점수", "kind": "decor", "group": "decor", "interior_type": "modern", "interior_score": 15, "currency": "bangul", "value": 8, "sell_currency": "gold", "sell_value": 600, "art": "radio", "build_sec": 45 }
+  },
+  "consumables": {
+    "fish_cookie": { "name": "생선 쿠키", "icon": "🍪" },
+    "chicken_muffin": { "name": "닭가슴살 머핀", "icon": "🧁" },
+    "dried_anchovy": { "name": "말린 멸치", "icon": "🐟" },
+    "salmon_jerky": { "name": "연어 육포", "icon": "🥓" },
+    "catgrass": { "name": "캣그라스", "icon": "🌿" }
+  }
+}

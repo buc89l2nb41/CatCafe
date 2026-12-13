@@ -1,0 +1,14 @@
+# 남의 게임 파일(APK·풀어 낸 파일)과 그 분석 자료는 올리지 않음
+ref/
+analysis/
+bible/source-design.md
+bible/v2-handoff.md
+tools/re/
+# MakerHub 내부 상태
+.makerhub/
+# 기타
+node_modules/
+.vercel/
+*.log
+Thumbs.db
+.DS_Store

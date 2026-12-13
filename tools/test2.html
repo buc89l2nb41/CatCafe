@@ -1,0 +1,186 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>골목 고양이 찻집 2 자동 테스트</title>
+<style>
+  body { margin: 0; display: flex; gap: 12px; font: 14px/1.5 'Malgun Gothic', sans-serif; background: #333; color: #eee; }
+  iframe { width: 390px; height: 800px; border: 0; flex: none; background: #fff; }
+  #log { padding: 10px; white-space: pre-wrap; }
+  .ok { color: #8f8; } .no { color: #f88; }
+</style>
+<iframe id="f" src="/?demo&hour=12&all"></iframe>
+<div id="log">테스트 중…</div>
+<script>
+const out = []; let fails = 0;
+const log = (ok, msg) => { if (!ok) fails++; out.push(`<span class="${ok ? 'ok' : 'no'}">${ok ? '✔' : '✘'} ${msg}</span>`); document.getElementById('log').innerHTML = out.join('\n'); };
+const wait = ms => new Promise(r => setTimeout(r, ms));
+const f = document.getElementById('f');
+f.onload = async () => {
+  try {
+    const w = f.contentWindow, d = f.contentDocument, $ = s => d.querySelector(s);
+    for (let i = 0; i < 50 && !w.__dbg; i++) await wait(100);
+    const { W, S, T, cam, iso, world } = w.__dbg;
+    const peek = () => S.server._peek();
+    // 헤드리스 iframe에서는 프레임이 멈출 수 있어 직접 돌림
+    const frames0 = w.__dbg.view.T;
+    await wait(500);
+    const rafRuns = w.__dbg.view.T > frames0;
+    log(true, `프레임 자동 진행: ${rafRuns ? '예' : '아니오(테스트가 직접 돌림)'}`);
+    // 처음엔 돌다가 중간에 멈추는 경우도 있어(그림을 여는 동안 등), 멈춘 동안만 테스트가 대신 돌림
+    let lastVT = -1;
+    setInterval(() => { const vt = w.__dbg.view.T; if (vt === lastVT) { try { world.update(0.05); } catch (e) { log(false, '갱신 오류 ' + e.message); } } lastVT = vt; }, 50);
+    const err = () => !$('#err').classList.contains('hidden') ? $('#err').textContent : '';
+    const tapWorld = (wx, wy) => {
+      const x = cam.x + wx * cam.z, y = cam.y + wy * cam.z, cv = $('#cv');
+      for (const t of ['pointerdown', 'pointerup']) cv.dispatchEvent(new w.PointerEvent(t, { pointerId: 7, clientX: x, clientY: y, bubbles: true }));
+    };
+    const tapTile = (tx, ty) => { const p = iso(tx + 0.5, ty + 0.5); tapWorld(p.x, p.y); };
+    const tapBubble = async pred => { const b = world.bubbles().find(pred); if (!b) return false; tapWorld(b.x, b.y); await wait(150); return true; };
+    const click = sel => { const el = $(sel); if (!el) throw new Error('없음: ' + sel); el.click(); };
+    const sheetOpen = () => !$('#sheetWrap').classList.contains('hidden');
+    await wait(800);
+    log(!err(), '처음 화면 오류 없음 ' + err());
+    const P0 = S.P;
+    log(P0.cats.length === 2 && P0.furniture.length === T.default.start_layout.length, `시작: 고양이 ${P0.cats.length}, 가구 ${P0.furniture.length}`);
+    const table = P0.furniture.find(x => x.id === 'table_round'), cart = P0.furniture.find(x => x.id === 'snack_cart');
+
+    // 1. 진열대 보충
+    log(await tapBubble(b => b.furn === cart.uid), '진열대 빈 말풍선 누르기');
+    log(sheetOpen() && $('#sheetTitle').textContent === '간식 진열대', '진열대 창 열림');
+    click('[data-act="cartRefill"]'); await wait(150);
+    log(S.P.furniture.find(x => x.uid === cart.uid).cart.phase === 'refilling', '보충 시작');
+    peek().furniture.find(x => x.uid === cart.uid).cart.refillEnd = Date.now() - 1; await w.__dbg.api('sync');
+    click('#sheetClose');
+    log(await tapBubble(b => b.furn === cart.uid && b.icon === '✅'), '보충 완료 말풍선');
+    log(S.P.furniture.find(x => x.uid === cart.uid).cart.stock === 6, '재고 6');
+
+    // 2. 접대
+    log(await tapBubble(b => b.furn === table.uid), '테이블 빈 말풍선 → 창');
+    const hostBtn = $('[data-act="hostStart"]:not([disabled])');
+    log(!!hostBtn, '접대할 고양이 버튼');
+    hostBtn.click(); await wait(200);
+    const hostCat = S.P.cats.find(c => c.state === 'host');
+    log(!!hostCat, '고양이 상태: 접대 ' + (hostCat && hostCat.name));
+    const vt0 = w.__dbg.view.T; await wait(1500);
+    log(W.guests.size === 1, '손님 묶음 생김' + ` (1.5초 동안 화면 시간 ${(w.__dbg.view.T - vt0).toFixed(2)}초)`);
+    // 판매 말풍선
+    peek().furniture.find(x => x.uid === table.uid).host.lastSaleAt = Date.now() - 999999; await w.__dbg.api('sync');
+    await wait(8000); // 8×8 방: 문에서 의자까지 6칸 넘게 걸음
+    const g0 = S.P.cur.gold;
+    const sold = await tapBubble(b => b.icon === '🍡');
+    log(sold && S.P.cur.gold > g0, `손님 간식 판매 ${g0}→${S.P.cur.gold}` + (sold ? '' : ' 손님: ' + JSON.stringify([...W.guests.values()].map(g => g.list.map(q => ({ x: +q.x.toFixed(2), y: +q.y.toFixed(2), sit: q.sit, path: q.path.length, chair: q.chair, d: q.delay }))))));
+    // 종료
+    peek().furniture.find(x => x.uid === table.uid).host.endAt = Date.now() - 1; await w.__dbg.api('sync');
+    const g1 = S.P.cur.gold;
+    log(await tapBubble(b => b.furn === table.uid && b.icon === '💰'), '완료 말풍선');
+    log(S.P.cur.gold > g1 && S.P.furniture.find(x => x.uid === table.uid).dirty, `접대 골드 ${g1}→${S.P.cur.gold}, 테이블 청소 필요`);
+    for (let i = 0; i < 80 && S.P.furniture.find(x => x.uid === table.uid).dirty; i++) await wait(200);
+    log(!S.P.furniture.find(x => x.uid === table.uid).dirty, '직원이 테이블 청소');
+
+    // 3. 오븐 사서 놓기
+    click('[data-nav="shop"]'); await wait(100);
+    click('[data-act="buy"][data-id="oven_brick"]'); await wait(100);
+    log(W.edit && W.edit.step === 'place', '놓기 모드');
+    const n0 = S.P.furniture.length;
+    tapTile(0, 0); await wait(150);
+    log(S.P.furniture.length === n0, '막힌 칸(화분)에는 안 놓임');
+    tapTile(4, 4); await wait(150);
+    log(S.P.furniture.length === n0 && W.edit?.pick?.x === 4 && !!$('[data-mb="ok"]'), '첫 탭은 자리만 고르고 "여기에 놓을까요?"');
+    tapTile(3, 4); await wait(150);
+    log(S.P.furniture.length === n0 && W.edit?.pick?.x === 3, '다른 칸을 누르면 자리만 바뀜');
+    tapTile(4, 4); await wait(100);
+    click('[data-mb="ok"]'); await wait(200);
+    const oven = S.P.furniture.find(x => x.id === 'oven_brick');
+    log(!!oven && !W.edit, '오븐 놓기 (4,4)');
+    // 편집: 회전, 이동, 보관, 꺼내기
+    click('[data-nav="edit"]'); await wait(100);
+    tapTile(oven.x, oven.y); await wait(100);
+    log(W.edit.uid === oven.uid, '편집: 오븐 고르기');
+    click('[data-mb="rotate"]'); await wait(150);
+    log(S.P.furniture.find(x => x.uid === oven.uid).dir === 1, '회전');
+    click('[data-mb="move"]'); await wait(100);
+    tapTile(4, 5); await wait(100);
+    tapTile(4, 5); await wait(200); // 같은 칸 한 번 더 = 확인
+    log(S.P.furniture.find(x => x.uid === oven.uid).y === 5, '이동 (4,5) — 같은 칸 두 번');
+    tapTile(4, 5); await wait(100);
+    click('[data-mb="store"]'); await wait(150);
+    log(S.P.storage.some(s => s.uid === oven.uid), '보관함에 넣기');
+    click('[data-mb="done"]'); await wait(100);
+    click('[data-nav="storage"]'); await wait(100);
+    click(`[data-act="unstore"][data-uid="${oven.uid}"]`); await wait(100);
+    tapTile(4, 4); await wait(100);
+    click('[data-mb="ok"]'); await wait(200);
+    log(S.P.furniture.some(x => x.uid === oven.uid), '보관함에서 꺼내 놓기');
+
+    // 4. 요리
+    const ov = S.P.furniture.find(x => x.uid === oven.uid);
+    log(await tapBubble(b => b.furn === ov.uid), '오븐 빈 말풍선 → 창');
+    click('[data-act="cookStart"]'); await wait(150);
+    peek().furniture.find(x => x.uid === ov.uid).slots[0].endAt = Date.now() - 1; await w.__dbg.api('sync');
+    click('#sheetClose');
+    log(await tapBubble(b => b.furn === ov.uid), '요리 완료 말풍선');
+    log((S.P.items.fish_cookie || 0) >= 2, '생선 쿠키 받음 ' + S.P.items.fish_cookie);
+
+    // 5. 고양이 창: 캣푸드
+    const c0 = S.P.cats[0];
+    peek().cats[0].satiety = 1;
+    await w.__dbg.api('sync');
+    w.__dbg.UI.openCat(c0.uid); await wait(100);
+    const food = S.P.cur.catfood;
+    click('[data-act="feed"]'); await wait(150);
+    log(S.P.cur.catfood === food - 1, `캣푸드 ${food}→${S.P.cur.catfood}`);
+    click('#sheetClose');
+
+    // 6. 친구 카페
+    click('[data-nav="friends"]'); await wait(200);
+    click('[data-act="visit"][data-fid="n1"]'); await wait(400);
+    log(W.mode === 'friend', '친구 카페 방문');
+    const tf = W.cafe.furniture.find(x => x.id === 'table_round');
+    tapTile(tf.x, tf.y); await wait(150);
+    log(!sheetOpen(), '친구 카페 테이블은 조작 없음');
+    const cp = S.P.cur.coupon;
+    log(await tapBubble(b => b.icon === '🤝'), '건조기 도움 말풍선');
+    log(S.P.cur.coupon === cp + 1, `쿠폰 ${cp}→${S.P.cur.coupon}`);
+    log(await tapBubble(b => b.icon === '🔖'), '카운터 도장 말풍선');
+    log(S.P.cur.stamp === 1, '도장 1');
+    click('[data-nav="home"]'); await wait(300);
+    log(W.mode === 'my', '내 카페로');
+
+    // 7. 펫샵
+    click('[data-nav="more"]'); await wait(100);
+    click('[data-act="goPetshop"]'); await wait(300);
+    log(W.mode === 'petshop' && sheetOpen(), '펫샵 열림');
+    const nc = S.P.cats.length;
+    const pb = $('[data-act="petBuy"]:not([disabled])');
+    if (pb) { pb.click(); await wait(200); log(S.P.cats.length === nc + 1, '펫샵 고양이 사기'); }
+    else log(false, '살 수 있는 고양이 없음');
+    click('[data-nav="home"]'); await wait(300);
+
+    // 8. 테마 미리보기, 다른 카페
+    click('[data-nav="shop"]'); await wait(100);
+    click('[data-act="shopTab"][data-tab="theme"]'); await wait(100);
+    click('[data-act="themePreview"]'); await wait(300);
+    log(W.mode === 'theme', '테마 미리보기');
+    tapTile(0, 0); await wait(100);
+    log(!sheetOpen(), '테마 미리보기는 조작 없음');
+    click('[data-nav="home"]'); await wait(300);
+    click('[data-nav="more"]'); await wait(100);
+    click('[data-act="goOther"]'); await wait(400);
+    log(W.mode === 'other' && W.actors.size > 0, '다른 카페 (초기 배치 고양이 ' + W.actors.size + ')');
+    click('[data-nav="home"]'); await wait(300);
+
+    // 9. 확장
+    click('[data-nav="shop"]'); await wait(100);
+    click('[data-act="shopTab"][data-tab="expand"]'); await wait(100);
+    click('[data-act="expandStart"]'); await wait(150);
+    log(!!S.P.expanding, '확장 시작');
+    click('#sheetClose');
+    peek().expanding.endAt = Date.now() - 1; await w.__dbg.api('sync');
+    log(await tapBubble(b => b.icon === '🏗️'), '공사 완료 말풍선');
+    log(S.P.expand === 1, '확장 단계 1 (8×8)');
+    await wait(1500);
+    log(!err(), '끝까지 오류 없음 ' + err());
+  } catch (e) { log(false, '테스트 중단: ' + e.message); }
+  document.title = fails ? 'FAIL ' + fails : 'PASS';
+  document.body.dataset.done = '1';
+};
+</script>

@@ -1,0 +1,19 @@
+{
+  "_note": "임시값입니다. 원작 기획 데이터가 아닙니다.",
+  "help_per_friend_daily": 3,
+  "helper_coupon": 1,
+  "daily_coupon_max": 10,
+  "dryer_help_rate": 1.5,
+  "catgrass_help_rate": 2,
+  "stamp_max": 30,
+  "stamp_daily_charge": 5,
+  "heart_charge": { "currency": "bangul", "value": 2, "amount": 5 },
+  "beg_min_cafe_level": 3,
+  "runaway_helper_coupon": 2,
+  "neighbor_help_delay_sec": 40,
+  "breed_wait_sec": 300,
+  "runaway_help_daily": 2,
+  "costume_help_max": 5,
+  "costume_gift_max": 3,
+  "costume_gift_limit": 10
+}

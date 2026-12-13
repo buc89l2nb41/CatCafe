@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#f6ead6">
+  <title>골목 고양이 찻집</title>
+  <link rel="icon" href="img/ico-cat.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <canvas id="cv"></canvas>
+
+  <header id="hud">
+    <button class="stat" id="walletBtn"><span class="ico"><img src="art/icon/ic_gold.png" alt="" onerror="this.onerror=null;this.src='img/ico-gold.jpg'"></span><b id="gold">0</b><span class="ico"><img src="art/icon/ic_bangul.png" alt="" onerror="this.onerror=null;this.src='img/ico-bangul.jpg'"></span><b id="bangul">0</b></button>
+    <div class="stat lvbox"><span id="lv">Lv 1</span><div class="bar"><i id="lvbar"></i></div></div>
+    <div class="stat" title="분위기(인테리어) 점수"><span class="ico"><img src="art/icon/ic_mood.png" alt="분위기" onerror="this.onerror=null;this.src='img/ico-house.jpg'"></span><b id="interior">0</b></div>
+  </header>
+  <div id="modechip" class="hidden"></div>
+  <button id="goalsBtn" class="hidden"><img class="gi" src="art/icon/ic_goals.png" alt="" onerror="this.replaceWith(document.createTextNode('📋'))"> 오늘의 목표 <b id="goalsN">0/3</b></button>
+
+  <div id="zoom">
+    <button id="zoomIn" aria-label="확대">＋</button>
+    <button id="zoomOut" aria-label="축소">－</button>
+    <button id="zoomFit" aria-label="맞추기">⤢</button>
+    <button id="floorBtn" class="hidden" aria-label="층 바꾸기">1F</button>
+  </div>
+  <div id="tut" class="hidden"></div>
+
+  <div id="modebar" class="hidden"><div id="modeText"></div><div id="modeBtns"></div></div>
+
+  <nav id="nav">
+    <div id="navMy" class="navrow">
+      <button data-nav="shop"><span><img src="art/icon/ic_nav_shop.png" alt="" onerror="this.onerror=null;this.src='img/ico-shop.jpg'"></span>상점</button>
+      <button data-nav="edit"><span><img src="art/icon/ic_nav_edit.png" alt="" onerror="this.onerror=null;this.src='img/ico-edit.jpg'"></span>꾸미기</button>
+      <button data-nav="cats"><span><img src="art/icon/ic_nav_cats.png" alt="" onerror="this.onerror=null;this.src='img/ico-cat.jpg'"></span>고양이<i class="badge"></i></button>
+      <button data-nav="storage"><span><img src="art/icon/ic_nav_storage.png" alt="" onerror="this.onerror=null;this.src='img/ico-box.jpg'"></span>보관함</button>
+      <button data-nav="friends"><span><img src="art/icon/ic_nav_friends.png" alt="" onerror="this.onerror=null;this.src='img/ico-friends.jpg'"></span>친구</button>
+      <button data-nav="more"><span><img src="art/icon/ic_nav_more.png" alt="" onerror="this.replaceWith(document.createTextNode('☰'))"></span>더보기</button>
+    </div>
+    <div id="navAway" class="navrow hidden">
+      <button data-nav="home"><span><img src="img/ico-house.jpg" alt=""></span>내 카페로</button>
+      <span id="awayExtra"></span>
+    </div>
+  </nav>
+
+  <div id="sheetWrap" class="hidden">
+    <div id="sheet">
+      <div class="sheet-head"><h2 id="sheetTitle"></h2><button id="sheetClose" aria-label="닫기">✕</button></div>
+      <div id="sheetBody"></div>
+    </div>
+  </div>
+
+  <div id="intro" class="hidden"></div>
+  <div id="toasts"></div>
+  <div id="err" class="hidden"></div>
+  <script>
+    window.addEventListener('error', function (e) {
+      var el = document.getElementById('err');
+      el.textContent = '오류: ' + (e.message || e.error) + ' (' + (e.filename || '').split('/').pop() + ':' + e.lineno + ')';
+      el.classList.remove('hidden');
+    });
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

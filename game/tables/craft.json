@@ -1,0 +1,8 @@
+{
+  "_note": "임시값. 원작 숫자가 아님. 원작 조합 행은 다운로드 표에만 있어 확인되지 않았습니다. slots의 material은 실 색 번호(18 빨강, 19 주황, 20 노랑, 21 초록, 22 파랑), count는 한 번 만들 때 드는 개수. result_kind·result_value·result_count는 결과 종류·값·개수 칸. 이 파일이 없거나 recipes가 비면 조합 버튼이 나오지 않습니다.",
+  "recipes": [
+    { "index": 0, "name": "노을빛 엮기", "slots": [ { "material": 18, "count": 3 }, { "material": 19, "count": 2 } ], "result_kind": "currency", "result_value": "wool_sunset", "result_count": 1 },
+    { "index": 1, "name": "여름빛 엮기", "slots": [ { "material": 20, "count": 2 }, { "material": 21, "count": 2 } ], "result_kind": "currency", "result_value": "wool_summer", "result_count": 1 },
+    { "index": 2, "name": "푸른빛 엮기", "slots": [ { "material": 21, "count": 1 }, { "material": 22, "count": 3 } ], "result_kind": "currency", "result_value": "wool_bluelight", "result_count": 1 }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "_note": "임시값입니다. 원작 기획 데이터가 아닙니다. hotel: 호텔(U04), minigame: 미니게임(M01~M05), hunt: 사냥(H01~H03), attendance: 출석(Q05)",
+  "hotel": {
+    "base_slots": 2,
+    "upgrades": [
+      { "add": 2, "currency": "gold", "value": 3000 },
+      { "add": 3, "currency": "bangul", "value": 10 }
+    ],
+    "care": { "cooldown_sec": 300, "health": 20, "satiety": 15 }
+  },
+  "minigame": {
+    "coin_max": 10,
+    "coin_recover_sec": 180,
+    "coin_charge": { "currency": "bangul", "value": 2, "amount": 10 },
+    "pet": { "coin": 1, "intimacy": 3, "cat_exp": 2, "effects": ["골골", "꾹꾹", "발라당"] },
+    "play": {
+      "coin": 2, "recover_intimacy": 2, "cat_exp": 3,
+      "effects": ["점프", "앞발 펀치", "구르기", "꼬리 쫓기"],
+      "toys": [
+        { "index": 0, "name": "깃털 낚싯대", "desc": "살랑살랑 흔들어요", "icon": "🪶", "intimacy": 4 },
+        { "index": 1, "name": "털실 공", "desc": "데굴데굴 굴려요", "icon": "🧶", "intimacy": 3 },
+        { "index": 2, "name": "레이저 점", "desc": "바닥을 빙글빙글", "icon": "🔴", "intimacy": 5 }
+      ]
+    },
+    "feed": { "coin": 1, "satiety": 10, "intimacy": 1 }
+  },
+  "hunt": {
+    "min_cafe_level": 2,
+    "health_ratio": 0.3,
+    "satiety_ratio": 0.4,
+    "areas": [
+      {
+        "id": "roof", "name": "지붕 위", "mission": { "type": "cafe_level", "value": 2 },
+        "npc_icon": "🐦", "npc_line": "높은 곳은 조심해!",
+        "stages": [
+          { "name": "낮은 지붕", "time_sec": 120, "slots": [ { "max_lv": 3, "grade_power": 1 }, { "max_lv": 5, "grade_power": 2 } ],
+            "reward": [ { "key": "thread_red", "min": 1, "max": 3 }, { "key": "thread_orange", "min": 0, "max": 2 } ] },
+          { "name": "높은 지붕", "time_sec": 300, "slots": [ { "max_lv": 5, "grade_power": 2 } ],
+            "reward": [ { "key": "thread_yellow", "min": 1, "max": 3 }, { "key": "wool_sunset", "min": 0, "max": 1 } ] }
+        ]
+      },
+      {
+        "id": "river", "name": "개울가", "mission": { "type": "cafe_level", "value": 3 },
+        "npc_icon": "🐸", "npc_line": "물에 빠지지 마!",
+        "stages": [
+          { "name": "징검다리", "time_sec": 240, "slots": [ { "max_lv": 4, "grade_power": 1 }, { "max_lv": 5, "grade_power": 2 } ],
+            "reward": [ { "key": "thread_green", "min": 1, "max": 3 }, { "key": "thread_blue", "min": 0, "max": 2 } ] },
+          { "name": "갈대숲", "time_sec": 600, "slots": [ { "max_lv": 5, "grade_power": 3 } ],
+            "reward": [ { "key": "wool_summer", "min": 1, "max": 2 }, { "key": "wool_bluelight", "min": 0, "max": 1 } ] }
+        ]
+      }
+    ],
+    "daily_box": {
+      "mouse": { "limit": 3, "currency": "gold", "value": 300, "amount": 1 },
+      "thread": { "limit": 2, "currency": "gold", "value": 500, "key": "thread_red", "amount": 2 }
+    }
+  },
+  "attendance": [
+    { "day": 1, "kind": "currency", "item": "gold", "amount": 500 },
+    { "day": 2, "kind": "currency", "item": "catfood", "amount": 10 },
+    { "day": 3, "kind": "currency", "item": "bangul", "amount": 3 },
+    { "day": 4, "kind": "currency", "item": "coin", "amount": 5 },
+    { "day": 5, "kind": "currency", "item": "gold", "amount": 1500 },
+    { "day": 6, "kind": "currency", "item": "mouse", "amount": 2 },
+    { "day": 7, "kind": "currency", "item": "bangul", "amount": 10 }
+  ]
+}

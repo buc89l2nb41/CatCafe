@@ -1,0 +1,180 @@
+{
+  "_note": "임시값입니다. 원작 기획 데이터가 아니며, 이 게임에서 시험해 보려고 정한 숫자와 문장입니다. 미션 type 은 이 게임의 요청 이름입니다(원작 행동 타입 목록이 아님).",
+  "floors": { "max": 2, "open": [ { "floor": 2, "currency": "gold", "value": 20000, "min_cafe_level": 3 } ] },
+  "walls": {
+    "items": {
+      "wall_clock": { "name": "벽시계", "kind": "wall_decor", "art": "clock", "currency": "gold", "value": 400, "sell_currency": "gold", "sell_value": 120 },
+      "wall_frame": { "name": "고양이 액자", "kind": "wall_decor", "art": "frame", "currency": "gold", "value": 600, "sell_currency": "gold", "sell_value": 200 },
+      "wall_shelf": { "name": "벽 선반", "kind": "wall_item", "art": "shelf", "currency": "gold", "value": 800, "sell_currency": "gold", "sell_value": 250 },
+      "wall_planter": { "name": "걸이 화분", "kind": "wall_item", "art": "planter", "currency": "gold", "value": 700, "sell_currency": "gold", "sell_value": 220 }
+    }
+  },
+  "giftbox_grades": [
+    { "grade": 1, "name": "작은 선물", "reward": { "currency": "gold", "value": 200 } },
+    { "grade": 2, "name": "리본 선물", "reward": { "currency": "catfood", "value": 5 } },
+    { "grade": 3, "name": "반짝 선물", "reward": { "currency": "bangul", "value": 2 } }
+  ],
+  "breed": { "kitten_name": "아기", "slot_max": 5 },
+  "kitten": {
+    "feed": { "currency": "catfood", "value": 2 },
+    "feed_sec": 60,
+    "grow_steps": 3,
+    "grow_cost": [ { "currency": "gold", "value": 0 }, { "currency": "gold", "value": 300 }, { "currency": "gold", "value": 600 } ],
+    "sell": { "currency": "gold", "value": 500 }
+  },
+  "bowl_levels": [
+    { "lv": 1, "food": 3, "grade_min": 1, "grade_max": 1, "eat_sec": 60, "clean_sec": 60, "quiz_sec": 30, "heart_max": 3, "help_reduce_sec": 20, "hint": { "currency": "gold", "value": 100 }, "up": { "currency": "gold", "value": 3000 } },
+    { "lv": 2, "food": 5, "grade_min": 1, "grade_max": 2, "eat_sec": 90, "clean_sec": 60, "quiz_sec": 30, "heart_max": 5, "help_reduce_sec": 30, "hint": { "currency": "gold", "value": 150 }, "up": { "currency": "bangul", "value": 10 } },
+    { "lv": 3, "food": 8, "grade_min": 2, "grade_max": 3, "eat_sec": 120, "clean_sec": 90, "quiz_sec": 25, "heart_max": 8, "help_reduce_sec": 40, "hint": { "currency": "bangul", "value": 1 } }
+  ],
+  "quiz_fail_box": [
+    { "index": 0, "currency": "gold", "value": 100 },
+    { "index": 1, "currency": "catfood", "value": 2 },
+    { "index": 2, "currency": "coin", "value": 1 }
+  ],
+  "truck": {
+    "min_cafe_level": 3, "stay_sec": 600, "cool_sec": 900, "need_count": 4,
+    "need_pool": ["fish_cookie", "dried_anchovy", "catgrass"],
+    "reward": { "currency": "bangul", "value": 5 },
+    "help_reward": { "currency": "coupon", "value": 1 },
+    "name": "솜사탕 간식 트럭", "npc": { "body": "#f6d8bd", "hair": "#9b4d3a", "cloth": "#e07a5f", "apron": "#fffaf2" }, "body_index": 0
+  },
+  "seller": {
+    "min_cafe_level": 3, "stay_sec": 300, "cool_sec": 600, "visit_cool_sec": 900, "notify_hours": [12, 19],
+    "price_by_grade": { "1": { "currency": "gold", "value": 800 }, "2": { "currency": "gold", "value": 2500 }, "3": { "currency": "gold", "value": 8000 } },
+    "max_lv_price_by_grade": { "1": { "currency": "bangul", "value": 3 }, "2": { "currency": "bangul", "value": 8 }, "3": { "currency": "bangul", "value": 20 } },
+    "npc": { "body": "#e0ac84", "hair": "#2c2c3a", "cloth": "#3d5a80", "apron": "#f2cc8f" }
+  },
+  "neighbor_npc": { "name": "하람", "interval_sec": 120, "stay_sec": 25, "look": { "body": "#f1c9a5", "hair": "#6b4a2f", "cloth": "#b388c9" } },
+  "costume": {
+    "list": [ { "index": 0, "name": "여우 망토", "color": "#de8a35" }, { "index": 1, "name": "꿀벌 조끼", "color": "#f2cc8f" } ],
+    "shop": { "currency": "bangul", "value": 10 },
+    "burn_sec": 300,
+    "box_rewards": [ { "currency": "gold", "value": 800 }, { "currency": "bangul", "value": 3 }, { "currency": "wool_sunset", "value": 1 } ],
+    "_skills_note": "임시값. 원작 숫자가 아님. health_left·satiety_left·intimacy_left는 태우기가 끝날 때 남기는 상한(소모량 아님). 이 게임 눈금: 건강·포만은 고양이 최대치(cats.json levels) 이하, 친밀은 max_intimacy(100) 이하",
+    "skills": [
+      { "index": 0, "name": "따뜻한 망토", "desc": "춥지 않아요", "health_left": 40, "satiety_left": 25, "intimacy_left": 60 },
+      { "index": 1, "name": "부지런한 날개", "desc": "바쁘게 움직여요", "health_left": 30, "satiety_left": 35, "intimacy_left": 50 }
+    ]
+  },
+  "promote": { "need_max_level": true, "rate_by_grade": { "1": 0.7, "2": 0.4 }, "cost": { "currency": "gold", "value": 3000 } },
+  "rebirth": { "potion": { "currency": "bangul", "value": 5 } },
+  "quests": [
+    { "stage": 1, "name": "찻집 첫걸음", "missions": [
+      { "id": "q1", "type": "host/end", "name": "접대 마치기", "params": [], "group": 1, "need": 2, "shortcut": "cats", "tip": "찻상을 눌러 접대를 맡겨요", "skip_bangul": 2, "exp": 10, "gold": 300 },
+      { "id": "q2", "type": "cart/refill", "name": "진열대 채우기", "params": [], "group": 1, "need": 2, "shortcut": "shop", "tip": "진열대를 눌러요", "skip_bangul": 2, "exp": 10, "gold": 200 },
+      { "id": "q3", "type": "cat/feed", "name": "캣푸드 주기", "params": [], "group": 1, "need": 3, "shortcut": "cats", "tip": "고양이 창에서 캣푸드를 줘요", "skip_bangul": 1, "exp": 5, "gold": 150 }
+    ] },
+    { "stage": 2, "name": "골목 단골 만들기", "missions": [
+      { "id": "q4", "type": "guest/sell", "name": "손님에게 간식 팔기", "params": [], "group": 2, "need": 5, "shortcut": "shop", "tip": "손님 머리 위 간식을 눌러요", "skip_bangul": 3, "exp": 20, "gold": 500 },
+      { "id": "q5", "type": "mini/pet", "name": "미니게임 쓰다듬기", "params": [], "group": 2, "need": 3, "shortcut": "mini", "tip": "더보기 → 미니게임", "skip_bangul": 2, "exp": 15, "gold": 300 },
+      { "id": "q6", "type": "grass/harvest", "name": "캣그라스 수확", "params": [], "group": 2, "need": 2, "shortcut": "shop", "tip": "화분에 씨앗을 심어요", "skip_bangul": 2, "exp": 15, "gold": 300 }
+    ] }
+  ],
+  "event_quests": { "name": "첫눈 이벤트", "missions": [
+    { "id": "e1", "type": "cook/start", "name": "간식 굽기", "params": [], "group": 1, "need": 3, "shortcut": "shop", "tip": "오븐이나 건조대에서 만들어요", "skip_bangul": 3, "exp": 20, "gold": 800 },
+    { "id": "e2", "type": "attend/claim", "name": "출석하기", "params": [], "group": 1, "need": 2, "shortcut": "attend", "tip": "더보기 → 출석", "skip_bangul": 3, "exp": 20, "gold": 800 }
+  ] },
+  "challenge_types": { "host/end": "접대", "furn/buy": "가구 사기", "hunt/end": "사냥", "mini/play": "놀아주기", "guest/sell": "간식 판매" },
+  "challenge": [
+    { "type": "furn/buy", "need": 3, "reward": { "currency": "gold", "value": 1000 } },
+    { "type": "host/end", "need": 10, "reward": { "currency": "bangul", "value": 5 } },
+    { "type": "hunt/end", "need": 3, "reward": { "currency": "bangul", "value": 5 } }
+  ],
+  "daily_goals": {
+    "_note": "하루 목표: 날마다 pool에서 count개를 골라 동시에 보여 줌. type은 요청 이름(횟수 집계). 각각 reward, 다 하면 all_bonus",
+    "count": 3,
+    "pool": [
+      { "type": "host/end", "name": "손님 맞이하기", "need": 3, "icon": "🍵" },
+      { "type": "guest/sell", "name": "간식 팔기", "need": 3, "icon": "🍡" },
+      { "type": "mini/pet", "name": "고양이 쓰다듬기", "need": 2, "icon": "🤚" },
+      { "type": "cat/feed", "name": "캣푸드 주기", "need": 2, "icon": "🥫" },
+      { "type": "cook/start", "name": "간식 굽기", "need": 2, "icon": "🔥" },
+      { "type": "furn/buy", "name": "가구 하나 짓기", "need": 1, "icon": "🔨" },
+      { "type": "cart/refill", "name": "진열대 채우기", "need": 1, "icon": "🧺" },
+      { "type": "mini/play", "name": "고양이와 놀기", "need": 1, "icon": "🧶" }
+    ],
+    "reward": { "currency": "gold", "value": 200 },
+    "all_bonus": { "currency": "bangul", "value": 3 }
+  },
+  "daily_challenge": [
+    { "type": "guest/sell", "need": 3, "reward": { "currency": "gold", "value": 300 } },
+    { "type": "mini/play", "need": 2, "reward": { "currency": "coin", "value": 3 } },
+    { "type": "host/end", "need": 3, "reward": { "currency": "bangul", "value": 2 } }
+  ],
+  "bingo": {
+    "pool": [
+      { "type": "host/end", "name": "접대", "need": 2 }, { "type": "cart/refill", "name": "진열대 보충", "need": 2 },
+      { "type": "cook/start", "name": "간식 만들기", "need": 2 }, { "type": "cat/feed", "name": "캣푸드", "need": 2 },
+      { "type": "mini/pet", "name": "쓰다듬기", "need": 2 }, { "type": "mini/play", "name": "놀아주기", "need": 1 },
+      { "type": "guest/sell", "name": "간식 판매", "need": 3 }, { "type": "grass/start", "name": "씨앗 심기", "need": 1 },
+      { "type": "furn/buy", "name": "가구 사기", "need": 1 }, { "type": "staff/pocket", "name": "직원 주머니", "need": 1 },
+      { "type": "attend/claim", "name": "출석", "need": 1 }, { "type": "mini/feed", "name": "밥 주기", "need": 1 }
+    ],
+    "cell_reward": { "currency": "gold", "value": 100 },
+    "line_reward": { "currency": "bangul", "value": 2 },
+    "refresh": { "currency": "bangul", "value": 3 }
+  },
+  "speakers": {
+    "grandma": { "name": "윤 할머니", "look": { "body": "#f1c9a5", "hair": "#d9d4cf", "cloth": "#81b29a", "apron": "#f2cc8f" } },
+    "haram": { "name": "하람", "look": { "body": "#f1c9a5", "hair": "#6b4a2f", "cloth": "#b388c9" } }
+  },
+  "opening": {
+    "scenes": ["alley", "notice", "dream"],
+    "lines": [
+      { "scene": 0, "fx": "pan", "text": "오늘도 면접은 꽝… 우산도 없고." },
+      { "scene": 0, "fx": "bubble", "text": "어? 상자 안에서 무슨 소리가…" },
+      { "scene": 0, "fx": "shake", "text": "아기 고양이들이잖아! 비 맞으면 안 돼." },
+      { "scene": 1, "fx": "pan", "text": "여긴… 문 닫은 찻집?" },
+      { "scene": 1, "fx": "notice", "text": "‘가게를 맡아 줄 분을 찾습니다’…?" },
+      { "scene": 2, "fx": "bubble", "text": "고양이들이랑 같이 지낼 수 있는 곳이라면," },
+      { "scene": 2, "fx": "shake", "text": "여기서 작은 고양이 찻집을 열어 보자!" }
+    ],
+    "notice_title": "가게 주인 구함",
+    "dream_sign": "골목 고양이 찻집"
+  },
+  "tutorial": [
+    { "win": "illust", "speaker": "grandma", "face": "joy", "title": "환영해요", "text": "어서 와요! 오늘부터 이 찻집은 당신 거예요. 하나씩 알려 줄게요." },
+    { "win": "balloon", "speaker": "grandma", "face": "base", "target": "counter", "text": "여기가 카운터예요. 직원이 손님을 맞고 테이블을 치워요." },
+    { "win": "arrow", "speaker": "grandma", "face": "base", "target": "cart", "wait": "tut/cart_refill", "text": "먼저 간식 진열대를 채워요. 진열대를 눌러 ‘보충 시작’을 누르세요." },
+    { "win": "touch", "speaker": "grandma", "face": "joy", "target": "cart", "wait": "tut/cart_refill_done", "text": "처음이니까 바로 채워졌어요. ✅ 말풍선을 눌러요." },
+    { "win": "arrow", "speaker": "grandma", "face": "base", "target": "table", "wait": "tut/host_start", "text": "찻상을 눌러 고양이에게 손님 접대를 맡겨요." },
+    { "win": "touch", "speaker": "grandma", "face": "curious", "target": "guest", "wait": "tut/guest_sell", "text": "손님이 들어와요! 손님 위의 간식 말풍선을 눌러 팔아요." },
+    { "win": "touch", "speaker": "grandma", "face": "base", "target": "table", "wait": "host/end", "text": "접대가 끝나면 💰 말풍선이 떠요. 눌러서 받아요." },
+    { "win": "touch", "speaker": "grandma", "face": "joy", "target": "staff", "wait": "tut/staff_pocket", "text": "직원이 주머니를 챙겨 왔네요. 👛 말풍선을 눌러요." },
+    { "win": "cutscene", "speaker": "haram", "face": "curious", "title": "이웃", "text": "안녕하세요, 옆집 하람이에요! 고양이들이 배고파 보이는데요?" },
+    { "win": "arrow", "speaker": "haram", "face": "base", "target": "cat", "wait": "tut/feed", "text": "고양이를 눌러 🥫 캣푸드를 줘 보세요." },
+    { "win": "arrow", "speaker": "haram", "face": "joy", "target": "grass", "wait": "tut/grass_start", "text": "캣그라스 화분에 씨앗도 심어요. 화분을 눌러요." },
+    { "win": "balloon", "speaker": "haram", "face": "base", "target": "nav_more", "wait": "tut/mini_pet", "text": "☰ 더보기 → 🎮 미니게임에서 고양이를 쓰다듬어 줘요." },
+    { "win": "balloon", "speaker": "grandma", "face": "base", "target": "nav_shop", "wait": "tut/catfood", "text": "캣푸드가 모자라면 🛋️ 상점의 캣푸드 칸에서 사요. 첫 묶음은 선물이에요." },
+    { "win": "illust", "speaker": "grandma", "face": "joy", "title": "다 됐어요", "text": "이제 마음껏 꾸며 봐요. 힘들면 언제든 놀러 올게요." }
+  ],
+  "_tips": "버튼·가구를 처음 눌렀을 때 한 번만 뜨는 설명 (tips.js). 튜토리얼이 끝난 뒤부터. 더보기 → 도움말 다시 보기로 다시 볼 수 있음",
+  "tips": {
+    "howto": { "icon": "🎯", "title": "게임 방법", "lines": ["① 찻상을 누르고 고양이에게 접대를 맡기면 손님이 와서 앉아요.", "② 접대가 끝나면 💰 말풍선을 눌러 골드를 받아요. 손님 위 간식 말풍선을 누르면 간식도 팔아요.", "③ 간식은 🔥 화덕에서 굽고 🧺 진열대에 채워 둬요.", "④ 번 골드로 🔨 꾸미기에서 가구를 놓으면 분위기 점수가 오르고 손님이 더 벌어 줘요.", "⑤ 새 고양이는 🐱 고양이 → ‘펫샵 가기’에서 데려와요. 털색·무늬가 다르면 도감이 채워져요.", "⑥ 막히면 왼쪽 위 📋 오늘의 목표를 따라가 보세요. 이 설명은 더보기 → 게임 방법에서 다시 볼 수 있어요."] },
+    "shop": { "icon": "🛍️", "title": "상점", "lines": ["가구와 캣푸드를 사는 곳이에요.", "가구를 고르면 카페 바닥에 놓을 자리를 정해요.", "고양이 밥(🥫 캣푸드)이 모자라면 캣푸드 칸에서 사요."] },
+    "build": { "icon": "🔨", "title": "꾸미기", "lines": ["아래 막대에서 가구를 고르고 바닥을 누르면 ‘여기에 놓을까요?’가 나와요. ‘놓기’를 누르면 지어져요.", "장식 가구는 다 지어진 뒤에 인테리어 점수가 올라요.", "이미 놓인 가구를 누르면 이동·회전·보관·판매를 할 수 있어요.", "다 했으면 ‘완료’를 눌러요."] },
+    "place": { "icon": "📐", "title": "자리 정하기", "lines": ["바닥의 초록 칸을 누르면 그 자리에 미리 보여 주고 ‘여기에 놓을까요?’를 물어요.", "‘놓기’(또는 같은 칸 한 번 더)를 누르면 놓이고, 다른 칸을 누르면 자리를 바꿔요. 화면을 끌다가 잘못 눌러도 바로 놓이지 않아요.", "↻ 회전을 누르면 방향이 바뀌고, 옆 창에서 어느 쪽을 보는지 미리 볼 수 있어요.", "그만두려면 왼쪽 버튼을 눌러요."] },
+    "building": { "icon": "🚧", "title": "짓는 중", "lines": ["가구는 시간이 지나면 저절로 완성돼요. 직원이 와서 망치질을 도와요.", "기다리기 싫으면 가구를 눌러 🔔 방울로 바로 완성할 수 있어요.", "완성되면 인테리어 점수가 오르고 알림이 떠요."] },
+    "cats": { "icon": "🐱", "title": "고양이", "lines": ["우리 카페 고양이들이에요. 고양이가 손님을 접대하면 골드를 벌어요.", "새 고양이는 위의 ‘펫샵 가기’에서 골드로 데려와요.", "고양이를 누르면 상태를 보고 밥을 주거나 이름을 바꿀 수 있어요.", "‘도감’ 탭에서 지금까지 만난 털색·무늬를 모아 봐요."] },
+    "catDetail": { "icon": "💕", "title": "고양이 돌보기", "lines": ["포만·건강·친밀이 넉넉해야 손님 접대를 할 수 있어요.", "🥫 캣푸드를 주면 포만이 차요. 고양이가 바라는 간식을 주면 친밀도 올라요.", "건강은 침대·캣타워·소파에서 쉬면 돌아와요.", "❤ 좋아하는 가구 가까이의 찻상에서 일하면 더 벌고 덜 지쳐요."] },
+    "dex": { "icon": "📖", "title": "고양이 도감", "lines": ["털색과 무늬가 다른 고양이를 만날 때마다 한 칸씩 채워져요.", "새 칸을 채우면 골드를, 많이 모으면 🔔 방울을 받아요.", "새 고양이는 ‘내 고양이’ 탭의 ‘펫샵 가기’(또는 더보기 → 펫샵)에서 데려와요."] },
+    "goals": { "icon": "📋", "title": "오늘의 목표", "lines": ["날마다 목표 3개가 새로 나와요.", "다 채운 목표는 ‘받기’를 눌러 보상을 받아요.", "셋 다 하면 🎁 보너스로 방울을 더 줘요."] },
+    "storage": { "icon": "🧺", "title": "보관함", "lines": ["치워 둔 가구와 간식·재료가 모여 있어요.", "가구를 꺼내면 다시 카페에 놓을 수 있고, 팔 수도 있어요."] },
+    "more": { "icon": "☰", "title": "더보기", "lines": ["미니게임·출석·펫샵 같은 다른 놀거리가 여기 있어요.", "처음부터 다시 하기와 도움말 다시 보기도 여기 있어요."] },
+    "wallet": { "icon": "💰", "title": "재화", "lines": ["골드는 손님 접대와 간식 판매로 벌어요.", "🔔 방울은 기다리는 시간을 바로 끝낼 때 써요. 목표·도감·출석으로 받아요."] },
+    "mini": { "icon": "🎮", "title": "미니게임", "lines": ["코인을 써서 고양이를 쓰다듬고 놀아 주고 밥을 줘요.", "고양이와 친해지는 가장 쉬운 방법이에요."] },
+    "attend": { "icon": "📅", "title": "출석", "lines": ["하루에 한 번 들어오면 보상을 받아요."] },
+    "petshop": { "icon": "🐈", "title": "펫샵", "lines": ["새 고양이를 데려오는 곳이에요.", "카페 분위기 점수가 높을수록 귀한 고양이가 자주 나와요.", "펫샵에 있는 동안 카페 일은 멈춰요. 아래 버튼으로 돌아가요."] },
+    "hunt": { "icon": "🏹", "title": "사냥", "lines": ["고양이를 밖으로 보내 실과 울 같은 재료를 모아 와요.", "카페 레벨이 오르면 열려요."] },
+    "f_table": { "icon": "🍵", "title": "찻상", "lines": ["고양이에게 접대를 맡기면 손님이 와서 앉아요.", "손님 위에 간식 말풍선이 뜨면 눌러서 팔아요 (진열대에 간식이 있어야 해요).", "접대가 끝나면 💰 말풍선을 눌러 골드를 받아요.", "분위기 점수가 높고 고양이가 좋아하는 가구가 가까우면 더 벌어요."] },
+    "f_counter": { "icon": "🛎️", "title": "카운터", "lines": ["직원이 일하는 곳이에요.", "직원은 손님이 떠난 찻상을 치우고, 가끔 👛 주머니를 가져와요. 말풍선을 눌러 받아요."] },
+    "f_cart": { "icon": "🧺", "title": "간식 진열대", "lines": ["손님에게 팔 간식을 채워 두는 곳이에요.", "‘보충 시작’을 누르고 시간이 지나면 ‘보충 완료’로 채워요.", "유통기한이 지나면 치우고 다시 채워야 해요."] },
+    "f_oven": { "icon": "🔥", "title": "간식 화덕", "lines": ["칸마다 간식을 하나씩 구워요. 다 구우면 ‘받기’를 눌러요.", "간식은 고양이가 바랄 때 주면 친밀이 올라요."] },
+    "f_grass": { "icon": "🌱", "title": "캣그라스 화분", "lines": ["씨앗을 심고 다 자라면 수확해요.", "캣그라스는 고양이 간식이에요."] },
+    "f_rest": { "icon": "💤", "title": "쉬는 가구", "lines": ["고양이가 스스로 와서 쉬며 건강을 되찾아요.", "레벨에 맞는 고양이만 올라가요. 창에서 범위를 확인해요."] },
+    "f_toy": { "icon": "🧶", "title": "장난감", "lines": ["고양이가 가끔 와서 놀아요.", "놓아두면 인테리어 점수도 올라요."] },
+    "f_decor": { "icon": "🪴", "title": "장식", "lines": ["놓아두면 인테리어 점수가 올라요.", "분위기 점수가 높을수록 찻상 수입이 늘고 귀한 고양이가 자주 와요.", "고양이마다 좋아하는 가구가 있어요. 고양이 창의 ❤를 확인해요."] }
+  },
+  "nick": { "taken": ["별이네", "호두네", "관리자", "운영자"], "banned": ["바보", "멍청"] }
+}

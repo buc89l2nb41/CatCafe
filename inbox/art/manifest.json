@@ -1,0 +1,4980 @@
+{
+  "items": [
+    {
+      "file": "ref/ref_scene.png",
+      "for": "ref_scene",
+      "size": [
+        1600,
+        1200
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. A small cozy cat teahouse interior in an alley, isometric room with two back walls and wooden floor, a round tea table, a rattan cat bed, a snack cart, a cat tower, a potted monstera, three chubby cats (orange tabby, gray, white) sitting and loafing, warm afternoon light through the right-wall window, a wooden door and small blank signboard on the left wall. Whole room fully visible, blank signboard with no letters, no words, no logo.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "생성 파일은 JPEG(1152x864)라 투명 채널이 없었고 회색, 흰색 바둑판이 깔려 있었다. 바둑판만 지워 PNG RGBA로 저장한 뒤 1600x1200으로 늘렸다. 가장자리에 얇은 흰 테가 조금 남을 수 있다."
+    },
+    {
+      "file": "ref/ref_cat.png",
+      "for": "ref_cat",
+      "size": [
+        601,
+        779
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. One chubby chibi cat, orange cream tabby with soft stripes, sitting facing front-left, big round eyes, tiny pink nose, blush on cheeks, short round tail curled around paws. Single cat only, isolated, no ground shadow, no text.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "JPEG 바둑판을 지우고 여백 12px로 잘랐다. 게임용 4배 높이(약 120px)보다 크다."
+    },
+    {
+      "file": "ref/ref_furniture.png",
+      "for": "ref_furniture",
+      "size": [
+        882,
+        709
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. One round low wooden tea table with a teapot and two cups on it, isometric, standing on one floor tile. Single table only, isolated, no ground shadow, no text.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "JPEG 바둑판을 지우고 여백 12px로 잘랐다. 발밑 타일은 2:1 마름모가 아니라 사각에 가깝다."
+    },
+    {
+      "file": "ref/ref_scene_v2.png",
+      "for": "ref_scene",
+      "size": [
+        1600,
+        1200
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. A small cozy cat teahouse interior in an alley, isometric room with two back walls and wooden floor, a round tea table, a rattan cat bed, a snack cart, a cat tower, a potted monstera, three chubby cats (orange tabby, gray, white) sitting and loafing, warm afternoon light through the right-wall window, a wooden door and small blank signboard on the left wall. Whole room fully visible, blank signboard with no letters, no words, no logo.",
+      "seed": null,
+      "ref": "ref/ref_scene.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "처음 그림의 흰 테(바둑판 잔여와 반투명 밝은 가장자리)만 지움. 그림은 다시 그리지 않음."
+    },
+    {
+      "file": "ref/ref_cat_v2.png",
+      "for": "ref_cat",
+      "size": [
+        601,
+        779
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. One chubby chibi cat, orange cream tabby with soft stripes, sitting facing front-left, big round eyes, tiny pink nose, blush on cheeks, short round tail curled around paws. Single cat only, isolated, no ground shadow, no text.",
+      "seed": null,
+      "ref": "ref/ref_cat.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "처음 그림의 밝은 가장자리만 지움. 그림은 다시 그리지 않음."
+    },
+    {
+      "file": "ref/ref_furniture_v2.png",
+      "for": "ref_furniture",
+      "size": [
+        882,
+        709
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. One round low wooden tea table with a teapot and two cups on it, isometric, standing on one floor tile. Single table only, isolated, no ground shadow, no text.",
+      "seed": null,
+      "ref": "ref/ref_furniture.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "처음 그림의 밝은 가장자리만 지움. 그림은 다시 그리지 않음."
+    },
+    {
+      "file": "room/floor_wood.png",
+      "for": "floor_wood",
+      "size": [
+        256,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. One isometric diamond floor tile, warm honey-brown wooden planks, seamless edges so tiles connect, exactly 256x128 diamond. FLAT top face only, no side thickness.",
+      "seed": null,
+      "ref": "ref/ref_scene_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "v2 그림체를 참고로 그림. 흰 배경 또는 검은 배경을 투명으로 지움."
+    },
+    {
+      "file": "room/floor_wood_alt.png",
+      "for": "floor_wood_alt",
+      "size": [
+        256,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. One isometric diamond floor tile, slightly lighter wood grain variant, same shape.",
+      "seed": null,
+      "ref": "ref/ref_scene_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "v2 그림체를 참고로 그림. 흰 배경 또는 검은 배경을 투명으로 지움."
+    },
+    {
+      "file": "room/wall_left.png",
+      "for": "wall_left",
+      "size": [
+        256,
+        448
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. One isometric back-left wall segment, cream striped wallpaper, wooden baseboard and thin wooden top trim, seamless left and right edges, width of one floor tile.",
+      "seed": null,
+      "ref": "ref/ref_scene_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "v2 그림체를 참고로 그림. 흰 배경 또는 검은 배경을 투명으로 지움."
+    },
+    {
+      "file": "room/wall_right.png",
+      "for": "wall_right",
+      "size": [
+        256,
+        448
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. One isometric back-right wall segment, cream striped wallpaper, wooden baseboard and thin wooden top trim, seamless left and right edges, width of one floor tile.",
+      "seed": null,
+      "ref": "ref/ref_scene_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "v2 그림체를 참고로 그림. 흰 배경 또는 검은 배경을 투명으로 지움."
+    },
+    {
+      "file": "room/door_closed.png",
+      "for": "door_closed",
+      "size": [
+        884,
+        1172
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. A rounded-top wooden cafe door on an isometric left wall, small fish-shaped window, brass handle, closed.",
+      "seed": null,
+      "ref": "ref/ref_scene_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "v2 그림체를 참고로 그림. 흰 배경 또는 검은 배경을 투명으로 지움."
+    },
+    {
+      "file": "room/door_open.png",
+      "for": "door_open",
+      "size": [
+        886,
+        1174
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. A rounded-top wooden cafe door on an isometric left wall, small fish-shaped window, brass handle, swung open inward, warm light from outside.",
+      "seed": null,
+      "ref": "ref/ref_scene_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "v2 그림체를 참고로 그림. 흰 배경 또는 검은 배경을 투명으로 지움."
+    },
+    {
+      "file": "room/window_day.png",
+      "for": "window_day",
+      "size": [
+        884,
+        1172
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. A wooden-framed cafe window on an isometric right wall, small cream curtains, blue daytime sky outside.",
+      "seed": null,
+      "ref": "ref/ref_scene_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "v2 그림체를 참고로 그림. 흰 배경 또는 검은 배경을 투명으로 지움."
+    },
+    {
+      "file": "room/window_night.png",
+      "for": "window_night",
+      "size": [
+        884,
+        1172
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. A wooden-framed cafe window on an isometric right wall, small cream curtains, dark night outside, warm yellow light on the frame.",
+      "seed": null,
+      "ref": "ref/ref_scene_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "v2 그림체를 참고로 그림. 흰 배경 또는 검은 배경을 투명으로 지움."
+    },
+    {
+      "file": "room/sign_board.png",
+      "for": "sign_board",
+      "size": [
+        433,
+        834
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. A blank dark-wood signboard hanging on an isometric left wall, small cat-ear shapes on the top corners, no text.",
+      "seed": null,
+      "ref": "ref/ref_scene_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "v2 그림체를 참고로 그림. 흰 배경 또는 검은 배경을 투명으로 지움."
+    },
+    {
+      "file": "room/room_edge.png",
+      "for": "room_edge",
+      "size": [
+        256,
+        163
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Chibi proportions, small blush on characters. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. Isometric floor slab front edge, thick wooden border, one tile wide.",
+      "seed": null,
+      "ref": "ref/ref_scene_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "v2 그림체를 참고로 그림. 흰 배경 또는 검은 배경을 투명으로 지움."
+    },
+    {
+      "file": "furniture/counter_wood.png",
+      "for": "counter_wood",
+      "size": [
+        1048,
+        1048
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. One isometric furniture sprite standing on one floor tile (256x128 diamond base), small wooden cafe counter with a cash box and a tiny bell.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "처음 카페 가구. 상태 그림은 아직 없음. 발밑은 사각 타일에 가깝다."
+    },
+    {
+      "file": "furniture/table_round.png",
+      "for": "table_round",
+      "size": [
+        1048,
+        1048
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. One isometric furniture sprite standing on one floor tile (256x128 diamond base), round low wooden tea table with teapot and two cups.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "처음 카페 가구. 상태 그림은 아직 없음. 발밑은 사각 타일에 가깝다."
+    },
+    {
+      "file": "furniture/chair.png",
+      "for": "chair",
+      "size": [
+        1021,
+        1042
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. One isometric furniture sprite standing on one floor tile (256x128 diamond base), small round wooden stool with a cushion.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "처음 카페 가구. 상태 그림은 아직 없음. 발밑은 사각 타일에 가깝다."
+    },
+    {
+      "file": "furniture/snack_cart.png",
+      "for": "snack_cart",
+      "size": [
+        832,
+        771
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. One isometric furniture sprite standing on one floor tile (256x128 diamond base), small wooden snack cart with two shelves of cat treats in jars.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "처음 카페 가구. 상태 그림은 아직 없음. 발밑은 사각 타일에 가깝다."
+    },
+    {
+      "file": "furniture/sofa_one.png",
+      "for": "sofa_one",
+      "size": [
+        832,
+        776
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. One isometric furniture sprite standing on one floor tile (256x128 diamond base), small terracotta armchair with a plump cushion.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "처음 카페 가구. 상태 그림은 아직 없음. 발밑은 사각 타일에 가깝다."
+    },
+    {
+      "file": "furniture/grass_pot.png",
+      "for": "grass_pot",
+      "size": [
+        1022,
+        1021
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. One isometric furniture sprite standing on one floor tile (256x128 diamond base), terracotta pot with soil.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "처음 카페 가구. 상태 그림은 아직 없음. 발밑은 사각 타일에 가깝다."
+    },
+    {
+      "file": "furniture/plant.png",
+      "for": "plant",
+      "size": [
+        1048,
+        1048
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Cute cozy hand-drawn game sprite, soft rounded shapes, thin warm-brown outlines (#4a3a33), gentle flat shading with one soft highlight, warm paper-like palette: terracotta #e07a5f, sage green #81b29a, butter yellow #f2cc8f, cream #fffaf2, ink brown #4a3a33. Isometric 2:1 view, camera looking from the front, objects facing front-left, light from the top-left. Clean silhouette, no text, no watermark, no shadow on the ground, transparent background, centered, full object visible. One isometric furniture sprite standing on one floor tile (256x128 diamond base), monstera plant in a white pot.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "처음 카페 가구. 상태 그림은 아직 없음. 발밑은 사각 타일에 가깝다."
+    },
+    {
+      "file": "furniture/snack_cart_half.png",
+      "for": "snack_cart_half",
+      "size": [
+        786,
+        940
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Same style as the reference furniture. half empty",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "기본 가구를 참고해 상태만 바꿈."
+    },
+    {
+      "file": "furniture/snack_cart_empty.png",
+      "for": "snack_cart_empty",
+      "size": [
+        1020,
+        956
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Same style as the reference furniture. empty shelves",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "기본 가구를 참고해 상태만 바꿈."
+    },
+    {
+      "file": "furniture/snack_cart_old.png",
+      "for": "snack_cart_old",
+      "size": [
+        1027,
+        964
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Same style as the reference furniture. treats look stale and gray",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "기본 가구를 참고해 상태만 바꿈."
+    },
+    {
+      "file": "furniture/grass_pot_sprout.png",
+      "for": "grass_pot_sprout",
+      "size": [
+        1027,
+        1028
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Same style as the reference furniture. tiny green sprouts",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "기본 가구를 참고해 상태만 바꿈."
+    },
+    {
+      "file": "furniture/grass_pot_grown.png",
+      "for": "grass_pot_grown",
+      "size": [
+        1028,
+        1027
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Same style as the reference furniture. lush tall cat grass",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "기본 가구를 참고해 상태만 바꿈."
+    },
+    {
+      "file": "cat/cat_loaf_body.png",
+      "for": "cat_loaf_body",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "cat/cat_loaf_face.png",
+      "for": "cat_loaf_face",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "cat/cat_loaf_face_closed.png",
+      "for": "cat_loaf_face_closed",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "cat/cat_loaf_patch.png",
+      "for": "cat_loaf_patch",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_loaf_point.png",
+      "for": "cat_loaf_point",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_loaf_socks.png",
+      "for": "cat_loaf_socks",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_loaf_spots.png",
+      "for": "cat_loaf_spots",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_loaf_tabby.png",
+      "for": "cat_loaf_tabby",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_loaf_tuxedo.png",
+      "for": "cat_loaf_tuxedo",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_paw_body.png",
+      "for": "cat_paw_body",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "cat/cat_paw_face.png",
+      "for": "cat_paw_face",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "cat/cat_paw_face_closed.png",
+      "for": "cat_paw_face_closed",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "cat/cat_paw_patch.png",
+      "for": "cat_paw_patch",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_paw_point.png",
+      "for": "cat_paw_point",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_paw_socks.png",
+      "for": "cat_paw_socks",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_paw_spots.png",
+      "for": "cat_paw_spots",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_paw_tabby.png",
+      "for": "cat_paw_tabby",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_paw_tuxedo.png",
+      "for": "cat_paw_tuxedo",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_run_body_x4.png",
+      "for": "cat_run_body_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "cat/cat_run_face_closed_x4.png",
+      "for": "cat_run_face_closed_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "cat/cat_run_face_x4.png",
+      "for": "cat_run_face_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "cat/cat_run_patch_x4.png",
+      "for": "cat_run_patch_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_run_point_x4.png",
+      "for": "cat_run_point_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_run_socks_x4.png",
+      "for": "cat_run_socks_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_run_spots_x4.png",
+      "for": "cat_run_spots_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_run_tabby_x4.png",
+      "for": "cat_run_tabby_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_run_tuxedo_x4.png",
+      "for": "cat_run_tuxedo_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_sit_body.png",
+      "for": "cat_sit_body",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "cat/cat_sit_face.png",
+      "for": "cat_sit_face",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "cat/cat_sit_face_closed.png",
+      "for": "cat_sit_face_closed",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "cat/cat_sit_patch.png",
+      "for": "cat_sit_patch",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_sit_point.png",
+      "for": "cat_sit_point",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_sit_socks.png",
+      "for": "cat_sit_socks",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_sit_spots.png",
+      "for": "cat_sit_spots",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_sit_tabby.png",
+      "for": "cat_sit_tabby",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_sit_tuxedo.png",
+      "for": "cat_sit_tuxedo",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_sleep_body.png",
+      "for": "cat_sleep_body",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "cat/cat_sleep_face.png",
+      "for": "cat_sleep_face",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "cat/cat_sleep_face_closed.png",
+      "for": "cat_sleep_face_closed",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "cat/cat_sleep_patch.png",
+      "for": "cat_sleep_patch",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_sleep_point.png",
+      "for": "cat_sleep_point",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_sleep_socks.png",
+      "for": "cat_sleep_socks",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_sleep_spots.png",
+      "for": "cat_sleep_spots",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_sleep_tabby.png",
+      "for": "cat_sleep_tabby",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_sleep_tuxedo.png",
+      "for": "cat_sleep_tuxedo",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_walk_body_x4.png",
+      "for": "cat_walk_body_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "cat/cat_walk_face_closed_x4.png",
+      "for": "cat_walk_face_closed_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "cat/cat_walk_face_x4.png",
+      "for": "cat_walk_face_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "cat/cat_walk_patch_x4.png",
+      "for": "cat_walk_patch_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_walk_point_x4.png",
+      "for": "cat_walk_point_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_walk_socks_x4.png",
+      "for": "cat_walk_socks_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_walk_spots_x4.png",
+      "for": "cat_walk_spots_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_walk_tabby_x4.png",
+      "for": "cat_walk_tabby_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/cat_walk_tuxedo_x4.png",
+      "for": "cat_walk_tuxedo_x4",
+      "size": [
+        320,
+        180
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/costume_bee.png",
+      "for": "costume_bee",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "cat/costume_burn.png",
+      "for": "costume_burn",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "cat/costume_fox.png",
+      "for": "costume_fox",
+      "size": [
+        176,
+        176
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "cat/kitten_sit_body.png",
+      "for": "kitten_sit_body",
+      "size": [
+        144,
+        144
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "cat/kitten_sit_face.png",
+      "for": "kitten_sit_face",
+      "size": [
+        144,
+        144
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "cat/kitten_sit_face_closed.png",
+      "for": "kitten_sit_face_closed",
+      "size": [
+        144,
+        144
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "cat/kitten_sit_patch.png",
+      "for": "kitten_sit_patch",
+      "size": [
+        144,
+        144
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/kitten_sit_point.png",
+      "for": "kitten_sit_point",
+      "size": [
+        144,
+        144
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/kitten_sit_socks.png",
+      "for": "kitten_sit_socks",
+      "size": [
+        144,
+        144
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/kitten_sit_spots.png",
+      "for": "kitten_sit_spots",
+      "size": [
+        144,
+        144
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/kitten_sit_tabby.png",
+      "for": "kitten_sit_tabby",
+      "size": [
+        144,
+        144
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "cat/kitten_sit_tuxedo.png",
+      "for": "kitten_sit_tuxedo",
+      "size": [
+        144,
+        144
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_cat_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Black pattern marks only. Same canvas as the body, alignment is approximate."
+    },
+    {
+      "file": "people/grandma_base.png",
+      "for": "grandma_base",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/grandma_curious.png",
+      "for": "grandma_curious",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/grandma_joy.png",
+      "for": "grandma_joy",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/grandma_sad.png",
+      "for": "grandma_sad",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/grandma_stand.png",
+      "for": "grandma_stand",
+      "size": [
+        104,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/grandma_walk_x4.png",
+      "for": "grandma_walk_x4",
+      "size": [
+        390,
+        204
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/guest_body_sit.png",
+      "for": "guest_body_sit",
+      "size": [
+        138,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/guest_body_stand.png",
+      "for": "guest_body_stand",
+      "size": [
+        220,
+        220
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/guest_body_walk_x4.png",
+      "for": "guest_body_walk_x4",
+      "size": [
+        430,
+        204
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/guest_face_calm.png",
+      "for": "guest_face_calm",
+      "size": [
+        220,
+        220
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "people/guest_face_open.png",
+      "for": "guest_face_open",
+      "size": [
+        220,
+        220
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "people/guest_face_smile.png",
+      "for": "guest_face_smile",
+      "size": [
+        220,
+        220
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "people/guest_face_wink.png",
+      "for": "guest_face_wink",
+      "size": [
+        220,
+        220
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Kept eyes, nose, mouth, blush."
+    },
+    {
+      "file": "people/guest_hair_bob.png",
+      "for": "guest_hair_bob",
+      "size": [
+        220,
+        220
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/guest_hair_bun.png",
+      "for": "guest_hair_bun",
+      "size": [
+        220,
+        220
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/guest_hair_cap.png",
+      "for": "guest_hair_cap",
+      "size": [
+        220,
+        220
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/guest_hair_long.png",
+      "for": "guest_hair_long",
+      "size": [
+        220,
+        220
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/guest_hair_short.png",
+      "for": "guest_hair_short",
+      "size": [
+        220,
+        220
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/haram_base.png",
+      "for": "haram_base",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/haram_curious.png",
+      "for": "haram_curious",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/haram_joy.png",
+      "for": "haram_joy",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/haram_sad.png",
+      "for": "haram_sad",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/haram_stand.png",
+      "for": "haram_stand",
+      "size": [
+        113,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/haram_walk_x4.png",
+      "for": "haram_walk_x4",
+      "size": [
+        424,
+        204
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/part_stand.png",
+      "for": "part_stand",
+      "size": [
+        123,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/part_walk_x4.png",
+      "for": "part_walk_x4",
+      "size": [
+        430,
+        204
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/seller_stand.png",
+      "for": "seller_stand",
+      "size": [
+        160,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/seller_walk_x4.png",
+      "for": "seller_walk_x4",
+      "size": [
+        515,
+        204
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/staff_stand.png",
+      "for": "staff_stand",
+      "size": [
+        120,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/staff_walk_x4.png",
+      "for": "staff_walk_x4",
+      "size": [
+        416,
+        204
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/truck_driver_stand.png",
+      "for": "truck_driver_stand",
+      "size": [
+        128,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "people/truck_driver_walk_x4.png",
+      "for": "truck_driver_walk_x4",
+      "size": [
+        456,
+        204
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/bed_basket.png",
+      "for": "bed_basket",
+      "size": [
+        728,
+        604
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/bed_basket_dirty.png",
+      "for": "bed_basket_dirty",
+      "size": [
+        727,
+        607
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/catbox.png",
+      "for": "catbox",
+      "size": [
+        882,
+        776
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/dryer_bamboo.png",
+      "for": "dryer_bamboo",
+      "size": [
+        798,
+        816
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/dryer_bamboo_on.png",
+      "for": "dryer_bamboo_on",
+      "size": [
+        757,
+        983
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/giftbox.png",
+      "for": "giftbox",
+      "size": [
+        674,
+        727
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/giftbox_2.png",
+      "for": "giftbox_2",
+      "size": [
+        705,
+        780
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/giftbox_3.png",
+      "for": "giftbox_3",
+      "size": [
+        774,
+        848
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/kitten_cushion.png",
+      "for": "kitten_cushion",
+      "size": [
+        839,
+        649
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/lamp.png",
+      "for": "lamp",
+      "size": [
+        349,
+        912
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/lamp_on.png",
+      "for": "lamp_on",
+      "size": [
+        400,
+        928
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/landmark_well.png",
+      "for": "landmark_well",
+      "size": [
+        530,
+        715
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/landmark_well_ready.png",
+      "for": "landmark_well_ready",
+      "size": [
+        540,
+        930
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/mobile.png",
+      "for": "mobile",
+      "size": [
+        534,
+        907
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/mouse_toy.png",
+      "for": "mouse_toy",
+      "size": [
+        578,
+        501
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/oven_brick.png",
+      "for": "oven_brick",
+      "size": [
+        730,
+        746
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/oven_brick2.png",
+      "for": "oven_brick2",
+      "size": [
+        643,
+        887
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/oven_brick2_on.png",
+      "for": "oven_brick2_on",
+      "size": [
+        650,
+        897
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/oven_brick_on.png",
+      "for": "oven_brick_on",
+      "size": [
+        729,
+        747
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/quiz_box.png",
+      "for": "quiz_box",
+      "size": [
+        735,
+        772
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/radio.png",
+      "for": "radio",
+      "size": [
+        723,
+        925
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/shelf.png",
+      "for": "shelf",
+      "size": [
+        699,
+        894
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/snack_cart2.png",
+      "for": "snack_cart2",
+      "size": [
+        660,
+        808
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/snack_cart2_empty.png",
+      "for": "snack_cart2_empty",
+      "size": [
+        659,
+        813
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/snack_cart2_half.png",
+      "for": "snack_cart2_half",
+      "size": [
+        657,
+        840
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/snack_cart2_old.png",
+      "for": "snack_cart2_old",
+      "size": [
+        658,
+        815
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/stray_bowl.png",
+      "for": "stray_bowl",
+      "size": [
+        648,
+        525
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/stray_bowl_dirty.png",
+      "for": "stray_bowl_dirty",
+      "size": [
+        651,
+        540
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/stray_bowl_full.png",
+      "for": "stray_bowl_full",
+      "size": [
+        649,
+        539
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/table_round2.png",
+      "for": "table_round2",
+      "size": [
+        722,
+        908
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/tank.png",
+      "for": "tank",
+      "size": [
+        578,
+        811
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/tower_basic.png",
+      "for": "tower_basic",
+      "size": [
+        615,
+        931
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/truck_sign.png",
+      "for": "truck_sign",
+      "size": [
+        607,
+        970
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/wheel.png",
+      "for": "wheel",
+      "size": [
+        683,
+        834
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "wall/wall_clock.png",
+      "for": "wall_clock",
+      "size": [
+        204,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "wall/wall_frame.png",
+      "for": "wall_frame",
+      "size": [
+        203,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "wall/wall_planter.png",
+      "for": "wall_planter",
+      "size": [
+        179,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "wall/wall_shelf.png",
+      "for": "wall_shelf",
+      "size": [
+        200,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/bb_briefcase.png",
+      "for": "bb_briefcase",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/bb_broom.png",
+      "for": "bb_broom",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/bb_cake.png",
+      "for": "bb_cake",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/bb_check.png",
+      "for": "bb_check",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/bb_dango.png",
+      "for": "bb_dango",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/bb_flame.png",
+      "for": "bb_flame",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/bb_hearts.png",
+      "for": "bb_hearts",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/bb_money.png",
+      "for": "bb_money",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/bb_pudding.png",
+      "for": "bb_pudding",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/bb_purse.png",
+      "for": "bb_purse",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/bb_teacup.png",
+      "for": "bb_teacup",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_bangul.png",
+      "for": "ic_bangul",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_catfood.png",
+      "for": "ic_catfood",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_catgrass.png",
+      "for": "ic_catgrass",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_chicken_muffin.png",
+      "for": "ic_chicken_muffin",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_coin.png",
+      "for": "ic_coin",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_coupon.png",
+      "for": "ic_coupon",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_dried_anchovy.png",
+      "for": "ic_dried_anchovy",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_exp.png",
+      "for": "ic_exp",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_fish_cookie.png",
+      "for": "ic_fish_cookie",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_gold.png",
+      "for": "ic_gold",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_goldbangul.png",
+      "for": "ic_goldbangul",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_heart.png",
+      "for": "ic_heart",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_mouse.png",
+      "for": "ic_mouse",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_nav_cats.png",
+      "for": "ic_nav_cats",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_nav_edit.png",
+      "for": "ic_nav_edit",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_nav_friends.png",
+      "for": "ic_nav_friends",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_nav_more.png",
+      "for": "ic_nav_more",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_nav_shop.png",
+      "for": "ic_nav_shop",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_nav_storage.png",
+      "for": "ic_nav_storage",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_salmon_jerky.png",
+      "for": "ic_salmon_jerky",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_stamp.png",
+      "for": "ic_stamp",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_thread.png",
+      "for": "ic_thread",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_ticket.png",
+      "for": "ic_ticket",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_toy_feather.png",
+      "for": "ic_toy_feather",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_toy_laser.png",
+      "for": "ic_toy_laser",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_toy_yarn.png",
+      "for": "ic_toy_yarn",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "icon/ic_wool.png",
+      "for": "ic_wool",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "scene/guide_front.png",
+      "for": "guide_front",
+      "size": [
+        1600,
+        1000
+      ],
+      "frames": 1,
+      "bg": "opaque",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Storybook image fit to the spec size."
+    },
+    {
+      "file": "scene/hunt_river.png",
+      "for": "hunt_river",
+      "size": [
+        1080,
+        1080
+      ],
+      "frames": 1,
+      "bg": "opaque",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Storybook image fit to the spec size."
+    },
+    {
+      "file": "scene/hunt_roof.png",
+      "for": "hunt_roof",
+      "size": [
+        1080,
+        1080
+      ],
+      "frames": 1,
+      "bg": "opaque",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Storybook image fit to the spec size."
+    },
+    {
+      "file": "scene/op_alley.png",
+      "for": "op_alley",
+      "size": [
+        1080,
+        1920
+      ],
+      "frames": 1,
+      "bg": "opaque",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Storybook image fit to the spec size."
+    },
+    {
+      "file": "scene/op_dream.png",
+      "for": "op_dream",
+      "size": [
+        1080,
+        1920
+      ],
+      "frames": 1,
+      "bg": "opaque",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Storybook image fit to the spec size."
+    },
+    {
+      "file": "scene/op_flyer.png",
+      "for": "op_flyer",
+      "size": [
+        720,
+        900
+      ],
+      "frames": 1,
+      "bg": "opaque",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Storybook image fit to the spec size."
+    },
+    {
+      "file": "scene/op_notice.png",
+      "for": "op_notice",
+      "size": [
+        1080,
+        1920
+      ],
+      "frames": 1,
+      "bg": "opaque",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Storybook image fit to the spec size."
+    },
+    {
+      "file": "scene/title_art.png",
+      "for": "title_art",
+      "size": [
+        1080,
+        1080
+      ],
+      "frames": 1,
+      "bg": "opaque",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "Storybook image fit to the spec size."
+    },
+    {
+      "file": "scene/truck.png",
+      "for": "truck",
+      "size": [
+        512,
+        384
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "Common style sentence plus the art-prompts.md sentence for this file.",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름. 이 단계에서는 약관 원문을 다시 확인하지 않음.",
+      "note": "art-prompts.md line for this file. White or green backdrop removed."
+    },
+    {
+      "file": "furniture/counter_wood_v2.png",
+      "for": "counter_wood",
+      "size": [
+        720,
+        721
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass wooden cafe counter with cash box and bell, no floor tile",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor image generation",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/table_round_v2.png",
+      "for": "table_round",
+      "size": [
+        748,
+        745
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass round tea table, no floor tile",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor image generation",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/tower_basic_v2.png",
+      "for": "tower_basic",
+      "size": [
+        711,
+        1093
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass three-level cat tower, no extra floor tile",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor image generation",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/sofa_one_v2.png",
+      "for": "sofa_one",
+      "size": [
+        802,
+        886
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass terracotta armchair, no floor tile",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor image generation",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/bed_basket_dirty_v2.png",
+      "for": "bed_basket_dirty",
+      "size": [
+        961,
+        819
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/bed_basket_v2.png",
+      "for": "bed_basket",
+      "size": [
+        935,
+        786
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/catbox_v2.png",
+      "for": "catbox",
+      "size": [
+        1159,
+        1048
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/chair_v2.png",
+      "for": "chair",
+      "size": [
+        1553,
+        877
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/dryer_bamboo_on_v2.png",
+      "for": "dryer_bamboo_on",
+      "size": [
+        873,
+        951
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/dryer_bamboo_v2.png",
+      "for": "dryer_bamboo",
+      "size": [
+        843,
+        893
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/giftbox_2_v2.png",
+      "for": "giftbox_2",
+      "size": [
+        829,
+        919
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/giftbox_3_v2.png",
+      "for": "giftbox_3",
+      "size": [
+        935,
+        919
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/giftbox_v2.png",
+      "for": "giftbox",
+      "size": [
+        1073,
+        1047
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/grass_pot_grown_v2.png",
+      "for": "grass_pot_grown",
+      "size": [
+        829,
+        1106
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/grass_pot_sprout_v2.png",
+      "for": "grass_pot_sprout",
+      "size": [
+        855,
+        961
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/grass_pot_v2.png",
+      "for": "grass_pot",
+      "size": [
+        609,
+        685
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/kitten_cushion_v2.png",
+      "for": "kitten_cushion",
+      "size": [
+        973,
+        726
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/lamp_on_v2.png",
+      "for": "lamp_on",
+      "size": [
+        427,
+        1127
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/lamp_v2.png",
+      "for": "lamp",
+      "size": [
+        423,
+        1090
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/landmark_well_ready_v2.png",
+      "for": "landmark_well_ready",
+      "size": [
+        691,
+        981
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/landmark_well_v2.png",
+      "for": "landmark_well",
+      "size": [
+        703,
+        974
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/mobile_v2.png",
+      "for": "mobile",
+      "size": [
+        733,
+        1063
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/mouse_toy_v2.png",
+      "for": "mouse_toy",
+      "size": [
+        1024,
+        1024
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음. 회색 몸이라 배경을 따로 지움"
+    },
+    {
+      "file": "furniture/oven_brick2_on_v2.png",
+      "for": "oven_brick2_on",
+      "size": [
+        671,
+        846
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/oven_brick2_v2.png",
+      "for": "oven_brick2",
+      "size": [
+        681,
+        848
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/oven_brick_on_v2.png",
+      "for": "oven_brick_on",
+      "size": [
+        1057,
+        950
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/oven_brick_v2.png",
+      "for": "oven_brick",
+      "size": [
+        1089,
+        982
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/plant_v2.png",
+      "for": "plant",
+      "size": [
+        663,
+        896
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/quiz_box_v2.png",
+      "for": "quiz_box",
+      "size": [
+        1103,
+        912
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음. 꼬리표에 글자 없음"
+    },
+    {
+      "file": "furniture/radio_v2.png",
+      "for": "radio",
+      "size": [
+        889,
+        941
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/shelf_v2.png",
+      "for": "shelf",
+      "size": [
+        943,
+        1012
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/snack_cart2_empty_v2.png",
+      "for": "snack_cart2_empty",
+      "size": [
+        813,
+        773
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/snack_cart2_half_v2.png",
+      "for": "snack_cart2_half",
+      "size": [
+        843,
+        816
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/snack_cart2_old_v2.png",
+      "for": "snack_cart2_old",
+      "size": [
+        891,
+        845
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/snack_cart2_v2.png",
+      "for": "snack_cart2",
+      "size": [
+        835,
+        790
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/snack_cart_empty_v2.png",
+      "for": "snack_cart_empty",
+      "size": [
+        841,
+        808
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/snack_cart_half_v2.png",
+      "for": "snack_cart_half",
+      "size": [
+        841,
+        862
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/snack_cart_old_v2.png",
+      "for": "snack_cart_old",
+      "size": [
+        843,
+        820
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/snack_cart_v2.png",
+      "for": "snack_cart",
+      "size": [
+        785,
+        784
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/stray_bowl_dirty_v2.png",
+      "for": "stray_bowl_dirty",
+      "size": [
+        947,
+        783
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/stray_bowl_full_v2.png",
+      "for": "stray_bowl_full",
+      "size": [
+        997,
+        824
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/stray_bowl_v2.png",
+      "for": "stray_bowl",
+      "size": [
+        839,
+        683
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/table_round2_v2.png",
+      "for": "table_round2",
+      "size": [
+        913,
+        970
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/tank_v2.png",
+      "for": "tank",
+      "size": [
+        943,
+        1097
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/truck_sign_v2.png",
+      "for": "truck_sign",
+      "size": [
+        697,
+        1117
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "furniture/wheel_v2.png",
+      "for": "wheel",
+      "size": [
+        825,
+        950
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "second pass furniture, no floor, bottom center",
+      "seed": null,
+      "ref": "ref/ref_furniture_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "2차: 바닥 없음"
+    },
+    {
+      "file": "cat/cat_walk_body_x4_v2.png",
+      "for": "cat_walk_body_x4",
+      "size": [
+        1280,
+        249
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "4 frame body, light gray, blank face",
+      "seed": null,
+      "ref": "cat/cat_sit_body.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차"
+    },
+    {
+      "file": "cat/cat_walk_face_x4_v2.png",
+      "for": "cat_walk_face_x4",
+      "size": [
+        1280,
+        249
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "pattern or face on the same canvas as the body",
+      "seed": null,
+      "ref": "cat/cat_walk_body_x4_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 몸과 같은 칸"
+    },
+    {
+      "file": "cat/cat_walk_patch_x4_v2.png",
+      "for": "cat_walk_patch_x4",
+      "size": [
+        1280,
+        249
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "pattern or face on the same canvas as the body",
+      "seed": null,
+      "ref": "cat/cat_walk_body_x4_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 몸과 같은 칸"
+    },
+    {
+      "file": "cat/cat_walk_point_x4_v2.png",
+      "for": "cat_walk_point_x4",
+      "size": [
+        1280,
+        249
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "pattern or face on the same canvas as the body",
+      "seed": null,
+      "ref": "cat/cat_walk_body_x4_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 몸과 같은 칸"
+    },
+    {
+      "file": "cat/cat_walk_socks_x4_v2.png",
+      "for": "cat_walk_socks_x4",
+      "size": [
+        1280,
+        249
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "pattern or face on the same canvas as the body",
+      "seed": null,
+      "ref": "cat/cat_walk_body_x4_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 몸과 같은 칸"
+    },
+    {
+      "file": "cat/cat_walk_spots_x4_v2.png",
+      "for": "cat_walk_spots_x4",
+      "size": [
+        1280,
+        249
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "pattern or face on the same canvas as the body",
+      "seed": null,
+      "ref": "cat/cat_walk_body_x4_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 몸과 같은 칸"
+    },
+    {
+      "file": "cat/cat_walk_tabby_x4_v2.png",
+      "for": "cat_walk_tabby_x4",
+      "size": [
+        1280,
+        249
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "pattern or face on the same canvas as the body",
+      "seed": null,
+      "ref": "cat/cat_walk_body_x4_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 몸과 같은 칸"
+    },
+    {
+      "file": "cat/cat_walk_tuxedo_x4_v2.png",
+      "for": "cat_walk_tuxedo_x4",
+      "size": [
+        1280,
+        249
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "pattern or face on the same canvas as the body",
+      "seed": null,
+      "ref": "cat/cat_walk_body_x4_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 몸과 같은 칸"
+    },
+    {
+      "file": "cat/cat_run_body_x4_v2.png",
+      "for": "cat_run_body_x4",
+      "size": [
+        1280,
+        250
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "4 frame body, light gray, blank face",
+      "seed": null,
+      "ref": "cat/cat_sit_body.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차"
+    },
+    {
+      "file": "cat/cat_run_face_x4_v2.png",
+      "for": "cat_run_face_x4",
+      "size": [
+        1280,
+        250
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "pattern or face on the same canvas as the body",
+      "seed": null,
+      "ref": "cat/cat_run_body_x4_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 몸과 같은 칸"
+    },
+    {
+      "file": "cat/cat_run_patch_x4_v2.png",
+      "for": "cat_run_patch_x4",
+      "size": [
+        1280,
+        250
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "pattern or face on the same canvas as the body",
+      "seed": null,
+      "ref": "cat/cat_run_body_x4_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 몸과 같은 칸"
+    },
+    {
+      "file": "cat/cat_run_point_x4_v2.png",
+      "for": "cat_run_point_x4",
+      "size": [
+        1280,
+        250
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "pattern or face on the same canvas as the body",
+      "seed": null,
+      "ref": "cat/cat_run_body_x4_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 몸과 같은 칸"
+    },
+    {
+      "file": "cat/cat_run_socks_x4_v2.png",
+      "for": "cat_run_socks_x4",
+      "size": [
+        1280,
+        250
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "pattern or face on the same canvas as the body",
+      "seed": null,
+      "ref": "cat/cat_run_body_x4_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 몸과 같은 칸"
+    },
+    {
+      "file": "cat/cat_run_spots_x4_v2.png",
+      "for": "cat_run_spots_x4",
+      "size": [
+        1280,
+        250
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "pattern or face on the same canvas as the body",
+      "seed": null,
+      "ref": "cat/cat_run_body_x4_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 몸과 같은 칸"
+    },
+    {
+      "file": "cat/cat_run_tabby_x4_v2.png",
+      "for": "cat_run_tabby_x4",
+      "size": [
+        1280,
+        250
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "pattern or face on the same canvas as the body",
+      "seed": null,
+      "ref": "cat/cat_run_body_x4_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 몸과 같은 칸"
+    },
+    {
+      "file": "cat/cat_run_tuxedo_x4_v2.png",
+      "for": "cat_run_tuxedo_x4",
+      "size": [
+        1280,
+        250
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "pattern or face on the same canvas as the body",
+      "seed": null,
+      "ref": "cat/cat_run_body_x4_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 몸과 같은 칸"
+    },
+    {
+      "file": "people/guest_hair_bun_v2.png",
+      "for": "guest_hair_bun",
+      "size": [
+        394,
+        509
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "front view hair, face area empty",
+      "seed": null,
+      "ref": "people/guest_body_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 앞모습, 얼굴 자리 투명"
+    },
+    {
+      "file": "people/guest_hair_cap_v2.png",
+      "for": "guest_hair_cap",
+      "size": [
+        425,
+        429
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "front view hair, face area empty",
+      "seed": null,
+      "ref": "people/guest_body_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 앞모습, 얼굴 자리 투명"
+    },
+    {
+      "file": "people/guest_hair_long_v2.png",
+      "for": "guest_hair_long",
+      "size": [
+        465,
+        674
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "front view hair, face area empty",
+      "seed": null,
+      "ref": "people/guest_body_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 앞모습, 얼굴 자리 투명"
+    },
+    {
+      "file": "icon/ic_dex.png",
+      "for": "ic_dex",
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "menu icon",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차: 닫힌 책. 문서는 펼친 앨범"
+    },
+    {
+      "file": "icon/ic_goals.png",
+      "for": "ic_goals",
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "menu icon",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차"
+    },
+    {
+      "file": "icon/ic_build.png",
+      "for": "ic_build",
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "menu icon",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차"
+    },
+    {
+      "file": "icon/ic_mood.png",
+      "for": "ic_mood",
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "menu icon",
+      "seed": null,
+      "ref": "",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "3차"
+    },
+    {
+      "file": "people/guest_g1_stand.png",
+      "for": "guest_g1_stand",
+      "size": [
+        116,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "chibi college student, short black hair, mint green hoodie, blue jeans, small backpack, facing front-left, same art style as the staff reference",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차 g1 시험"
+    },
+    {
+      "file": "people/guest_g1_walk_x4.png",
+      "for": "guest_g1_walk_x4",
+      "size": [
+        420,
+        224
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "same student walk cycle, 4 frames, facing front-left, face visible",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차 g1 시험. 4칸 보폭이 다름"
+    },
+    {
+      "file": "people/guest_g1_sit.png",
+      "for": "guest_g1_sit",
+      "size": [
+        124,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "same student sitting, no chair, knees bent, feet down",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차 g1 시험"
+    },
+    {
+      "file": "people/guest_g2_stand.png",
+      "for": "guest_g2_stand",
+      "size": [
+        109,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "office worker, brown bob, beige trench coat, shoulder bag",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차"
+    },
+    {
+      "file": "people/guest_g2_walk_x4.png",
+      "for": "guest_g2_walk_x4",
+      "size": [
+        392,
+        224
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "office worker walk, 4 frames",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차"
+    },
+    {
+      "file": "people/guest_g2_sit.png",
+      "for": "guest_g2_sit",
+      "size": [
+        113,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "office worker sitting, no chair",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차"
+    },
+    {
+      "file": "people/guest_g3_stand.png",
+      "for": "guest_g3_stand",
+      "size": [
+        108,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "grandfather, white hair, glasses, brown cardigan",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차"
+    },
+    {
+      "file": "people/guest_g3_walk_x4.png",
+      "for": "guest_g3_walk_x4",
+      "size": [
+        392,
+        224
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "grandfather walk, 4 frames",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차"
+    },
+    {
+      "file": "people/guest_g3_sit.png",
+      "for": "guest_g3_sit",
+      "size": [
+        115,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "grandfather sitting, no chair",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차"
+    },
+    {
+      "file": "people/guest_g4_stand.png",
+      "for": "guest_g4_stand",
+      "size": [
+        123,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "little girl, pigtails, yellow raincoat, red boots",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차"
+    },
+    {
+      "file": "people/guest_g4_walk_x4.png",
+      "for": "guest_g4_walk_x4",
+      "size": [
+        472,
+        224
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "little girl walk, 4 frames",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차"
+    },
+    {
+      "file": "people/guest_g4_sit.png",
+      "for": "guest_g4_sit",
+      "size": [
+        137,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "little girl sitting, no chair",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차"
+    },
+    {
+      "file": "people/guest_g5_stand.png",
+      "for": "guest_g5_stand",
+      "size": [
+        107,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "young man, beige cap, denim jacket",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차"
+    },
+    {
+      "file": "people/guest_g5_walk_x4.png",
+      "for": "guest_g5_walk_x4",
+      "size": [
+        400,
+        224
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "young man walk, 4 frames, beige cap",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차"
+    },
+    {
+      "file": "people/guest_g5_sit.png",
+      "for": "guest_g5_sit",
+      "size": [
+        116,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "young man sitting, beige cap, no chair",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차"
+    },
+    {
+      "file": "people/guest_g6_stand.png",
+      "for": "guest_g6_stand",
+      "size": [
+        115,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "young woman, long chestnut hair, lavender sweater, cream skirt",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차"
+    },
+    {
+      "file": "people/guest_g6_walk_x4.png",
+      "for": "guest_g6_walk_x4",
+      "size": [
+        416,
+        224
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "young woman walk, 4 frames",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차"
+    },
+    {
+      "file": "people/guest_g6_sit.png",
+      "for": "guest_g6_sit",
+      "size": [
+        137,
+        224
+      ],
+      "frames": 1,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "young woman sitting, no chair",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "4차"
+    },
+    {
+      "file": "people/staff_walk_x4_v2.png",
+      "for": "staff_walk_x4_v2",
+      "size": [
+        876,
+        240
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "staff walk cycle, side view left, contact, pass, contact, pass",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "5차"
+    },
+    {
+      "file": "people/guest_g1_walk_x4_v2.png",
+      "for": "guest_g1_walk_x4_v2",
+      "size": [
+        808,
+        221
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "guest g1 walk cycle, side view left, contact, pass, contact, pass",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "5차"
+    },
+    {
+      "file": "people/guest_g2_walk_x4_v2.png",
+      "for": "guest_g2_walk_x4_v2",
+      "size": [
+        724,
+        224
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "guest g2 walk cycle, side view left, contact, pass, contact, pass",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "5차"
+    },
+    {
+      "file": "people/guest_g3_walk_x4_v2.png",
+      "for": "guest_g3_walk_x4_v2",
+      "size": [
+        764,
+        222
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "guest g3 walk cycle, side view left, contact, pass, contact, pass",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "5차"
+    },
+    {
+      "file": "people/guest_g4_walk_x4_v2.png",
+      "for": "guest_g4_walk_x4_v2",
+      "size": [
+        784,
+        227
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "guest g4 walk cycle, side view left, contact, pass, contact, pass",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "5차"
+    },
+    {
+      "file": "people/guest_g5_walk_x4_v2.png",
+      "for": "guest_g5_walk_x4_v2",
+      "size": [
+        776,
+        228
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "guest g5 walk cycle, side view left, contact, pass, contact, pass",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "5차"
+    },
+    {
+      "file": "people/guest_g6_walk_x4_v2.png",
+      "for": "guest_g6_walk_x4_v2",
+      "size": [
+        800,
+        227
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "guest g6 walk cycle, side view left, contact, pass, contact, pass",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "5차"
+    },
+    {
+      "file": "people/seller_walk_x4_v2.png",
+      "for": "seller_walk_x4_v2",
+      "size": [
+        888,
+        229
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "seller walk cycle, side view left, contact, pass, contact, pass",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "5차"
+    },
+    {
+      "file": "people/haram_walk_x4_v2.png",
+      "for": "haram_walk_x4_v2",
+      "size": [
+        940,
+        233
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "haram walk cycle, side view left, contact, pass, contact, pass",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "5차"
+    },
+    {
+      "file": "people/part_walk_x4_v2.png",
+      "for": "part_walk_x4_v2",
+      "size": [
+        908,
+        235
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "part walk cycle, side view left, contact, pass, contact, pass",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "5차"
+    },
+    {
+      "file": "people/truck_driver_walk_x4_v2.png",
+      "for": "truck_driver_walk_x4_v2",
+      "size": [
+        884,
+        232
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "truck driver walk cycle, side view left, contact, pass, contact, pass",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "5차"
+    },
+    {
+      "file": "people/grandma_walk_x4_v2.png",
+      "for": "grandma_walk_x4_v2",
+      "size": [
+        804,
+        224
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "grandma walk cycle, side view left, contact, pass, contact, pass",
+      "seed": null,
+      "ref": "people/staff_stand.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "5차"
+    },
+    {
+      "file": "people/seller_walk_x4_v3.png",
+      "for": "seller_walk_x4_v3",
+      "size": [
+        888,
+        229
+      ],
+      "frames": 4,
+      "bg": "transparent",
+      "tool": "Cursor GenerateImage",
+      "prompt": "seller walk, shoulder bag only, no suitcase",
+      "seed": null,
+      "ref": "people/seller_walk_x4_v2.png",
+      "license": "Cursor 이미지 생성. 상업 이용 가능 여부는 Cursor 약관에 따름.",
+      "note": "5차 수정"
+    }
+  ]
+}
